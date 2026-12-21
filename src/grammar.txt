@@ -1,0 +1,308 @@
+@1|Câu chào và câu khẳng định đơn giản|A + 好
+> Tiếng Trung không chia động từ, không có thì. "你好" = "bạn + tốt" nghĩa là "Xin chào". Tính từ đứng ngay sau chủ ngữ, không cần "là".
+- 你 好 ！|Xin chào!
+- 谢谢 你 ！|Cảm ơn bạn!
+- 对不起 。 没关系 。|Xin lỗi. – Không sao.
+- 他 好 吗 ？|Anh ấy khỏe không?
+@2|Câu hỏi với 吗 và câu với 是|A 是 B (吗)?
+> "是" nối hai danh từ (A là B). Thêm "吗" vào cuối câu kể để thành câu hỏi có/không. Phủ định: "不是". Hỏi tên: "你叫什么名字？". "呢" dùng để hỏi lại: "你呢？" = "Còn bạn?".
+- 我 是 越南 人 。|Tôi là người Việt Nam.
+- 你 是 中国 人 吗 ？|Bạn là người Trung Quốc à?
+- 我 不 是 中国 人 。|Tôi không phải người Trung Quốc.
+- 你 叫 什么 名字 ？|Bạn tên là gì?
+- 我 叫 小明 ， 你 呢 ？|Tôi tên Tiểu Minh, còn bạn?
+- 这 是 我 的 名字 。|Đây là tên của tôi.
+@3|Số đếm từ 1 đến 99|十 + số
+> Ghép số như toán: 十一 = 11, 二十 = 20, 二十五 = 25, 九十九 = 99. "一" đọc yī khi đếm, nhưng đổi thanh khi đứng trước chữ khác (xem phần Phát âm).
+- 十 一 ， 十 五 ， 二 十|Mười một, mười lăm, hai mươi
+- 十 二|Mười hai
+- 九 十 九|Chín mươi chín
+@4|Lượng từ và câu có 有/没有|Số + 个 + danh từ
+> Giữa số và danh từ phải có lượng từ. "个" là lượng từ phổ biến nhất. "有" = có; phủ định là "没有" (không dùng 不有). "几" hỏi số lượng nhỏ (dưới 10).
+- 我 家 有 四 个 人 。|Nhà tôi có bốn người.
+- 你 有 几 个 儿子 ？|Bạn có mấy con trai?
+- 我 没 有 儿子 。|Tôi không có con trai.
+- 爸爸 和 妈妈 在 家 。|Bố và mẹ ở nhà.
+@5|Ngày tháng và tuổi|年 + 月 + 日 + 星期
+> Thứ tự từ lớn đến nhỏ: năm – tháng – ngày – thứ. Thứ trong tuần: 星期一 (thứ Hai) … 星期六 (thứ Bảy), 星期日/星期天 (Chủ nhật). Hỏi tuổi: "你多大？" hoặc với trẻ em "你几岁？".
+- 今天 是 星期 几 ？|Hôm nay là thứ mấy?
+- 今天 是 二〇二六 年 九 月 一 日 。|Hôm nay là ngày 1 tháng 9 năm 2026.
+- 我 女儿 今年 五 岁 。|Con gái tôi năm nay năm tuổi.
+- 你 多少 岁 ？|Bạn bao nhiêu tuổi?
+@6|Nói giờ và trạng ngữ thời gian|Chủ ngữ + thời gian + động từ
+> Thời gian đặt TRƯỚC động từ (khác tiếng Việt thường đặt cuối câu). "了" ở cuối câu báo hiệu sự việc đã xảy ra hoặc tình huống mới.
+- 现在 几 点 ？|Bây giờ là mấy giờ?
+- 现在 下午 三 点 。|Bây giờ là 3 giờ chiều.
+- 我 上午 九 点 工作 。|Tôi làm việc lúc 9 giờ sáng.
+- 他 睡觉 了 。|Anh ấy ngủ rồi.
+@7|Câu có động từ và tân ngữ|Chủ ngữ + động từ + tân ngữ
+> Trật tự cơ bản giống tiếng Việt: Ai + làm gì + cái gì. Nơi chốn với "在" đặt trước động từ: 我在学校学习 (Tôi học ở trường).
+- 我 学习 汉语 。|Tôi học tiếng Trung.
+- 老师 在 学校 工作 。|Giáo viên làm việc ở trường.
+- 我 会 写 这 个 字 。|Tôi biết viết chữ này.
+- 你 读 什么 书 ？|Bạn đọc sách gì?
+@8|Động từ năng nguyện 会/能/想|会/能/想 + động từ
+> "会": biết làm (do học mà có). "能": có khả năng/điều kiện. "想": muốn. Đặt trước động từ chính.
+- 我 会 说 汉语 。|Tôi biết nói tiếng Trung.
+- 我 想 看 书 。|Tôi muốn đọc sách.
+- 你 明天 能 工作 吗 ？|Ngày mai bạn làm việc được không?
+- 我 很 喜欢 猫 。|Tôi rất thích mèo.
+@9|Mời và yêu cầu với 请|请 + động từ
+> "请" đứng đầu câu để mời/đề nghị lịch sự: 请坐 (Mời ngồi), 请喝茶 (Mời uống trà).
+- 请 喝 茶 。|Mời uống trà.
+- 你 想 吃 什么 ？|Bạn muốn ăn gì?
+- 我 想 喝 一 杯 水 。|Tôi muốn uống một cốc nước.
+- 我 很 喜欢 吃 苹果 。|Tôi rất thích ăn táo.
+@10|Hỏi giá với 多少钱|… 多少钱？
+> "这个多少钱？" = "Cái này bao nhiêu tiền?". Đơn vị khẩu ngữ: 块 (đồng). 这/那/哪 + lượng từ + danh từ: 这个、那些、哪个.
+- 这 个 多少 钱 ？|Cái này bao nhiêu tiền?
+- 这 些 衣服 很 好 。|Mấy bộ quần áo này tốt lắm.
+- 我 想 买 一 些 东西 。|Tôi muốn mua một ít đồ.
+- 那 个 二十 块 。|Cái kia hai mươi đồng.
+@11|Chỉ vị trí với 在|A 在 + nơi chốn
+> "在" = ở. Từ chỉ phương vị đứng SAU danh từ: 桌子上 (trên bàn), 家里 (trong nhà), 学校前面 (phía trước trường).
+- 猫 在 桌子 上 。|Con mèo ở trên bàn.
+- 我 的 电脑 在 椅子 下面 。|Máy tính của tôi ở dưới ghế.
+- 你 在 哪儿 ？|Bạn ở đâu?
+- 我 在 家 里 看 电视 。|Tôi xem ti vi ở trong nhà.
+@12|Đi lại và hỏi cách thức với 怎么|怎么 + động từ
+> "怎么去？" = "Đi bằng cách nào?". "坐" + phương tiện = đi bằng (xe, máy bay): 坐飞机、坐出租车.
+- 你 怎么 去 北京 ？|Bạn đi Bắc Kinh bằng gì?
+- 我 坐 飞机 去 。|Tôi đi máy bay.
+- 他 什么 时候 回 来 ？|Khi nào anh ấy về?
+- 你 住 在 哪儿 ？|Bạn sống ở đâu?
+@13|Câu vị ngữ tính từ với 很/太|Chủ ngữ + 很/太 + tính từ (了)
+> Tính từ làm vị ngữ thường cần phó từ "很" đứng trước (很 lúc này nghĩa nhẹ). "太…了" = quá…! "都" = đều, đặt sau chủ ngữ số nhiều.
+- 今天 天气 很 好 。|Hôm nay thời tiết đẹp.
+- 太 热 了 ！|Nóng quá!
+- 北京 的 天气 怎么样 ？|Thời tiết Bắc Kinh thế nào?
+- 我们 都 是 学生 。|Chúng tôi đều là học sinh.
+@14|Hỏi người với 谁|谁 + động từ / 是 + 谁
+> "谁" = ai, đứng đúng vị trí của từ muốn hỏi. Hỏi nghề: "你做什么工作？".
+- 他 是 谁 ？|Anh ấy là ai?
+- 喂 ， 你 好 ！|A lô, xin chào!
+- 我 妈妈 是 医生 。|Mẹ tôi là bác sĩ.
+- 你 做 什么 工作 ？|Bạn làm nghề gì?
+@15|Hỏi họ một cách lịch sự|您贵姓？
+> Hỏi họ lịch sự: "您贵姓？" Trả lời: "我姓王，叫王明". 您 là cách xưng hô kính trọng của 你.
+- 您 贵姓 ？|Ông/bà họ gì ạ?
+- 我 姓 王 。|Tôi họ Vương.
+- 我 哥哥 有 一 个 孩子 。|Anh trai tôi có một đứa con.
+@16|Hành động đang diễn ra|正在 + động từ (+ 呢)
+> "正在…(呢)" = đang… "着" sau động từ chỉ trạng thái kéo dài: 他笑着说 (anh ấy vừa cười vừa nói). "已经…了" = đã… rồi.
+- 我 正在 休息 呢 。|Tôi đang nghỉ ngơi.
+- 他 已经 起床 了 。|Anh ấy đã dậy rồi.
+- 我 每 天 早上 七 点 起床 。|Mỗi sáng tôi dậy lúc 7 giờ.
+- 电视 开 着 。|Ti vi đang bật.
+@17|Bổ ngữ thời lượng|Động từ + thời lượng
+> Thời lượng (bao lâu) đặt SAU động từ: 我跑了一个小时 (Tôi đã chạy một tiếng). "一起" = cùng nhau, đặt trước động từ.
+- 我 每 天 跑步 一 个 小时 。|Mỗi ngày tôi chạy bộ một tiếng.
+- 我们 一起 去 游泳 吧 ！|Chúng ta cùng đi bơi nhé!
+- 他 喜欢 打 篮球 。|Anh ấy thích chơi bóng rổ.
+@18|Đề nghị với 吧 và 两|… 吧 / 两 + lượng từ
+> "吧" cuối câu: đề nghị nhẹ nhàng hoặc phỏng đoán. Khi có lượng từ, số 2 dùng "两" chứ không dùng "二": 两个人.
+- 我们 吃 鱼 吧 。|Chúng ta ăn cá nhé.
+- 服务员 ， 我 要 两 杯 咖啡 。|Phục vụ ơi, tôi muốn hai cốc cà phê.
+- 这 个 菜 很 好吃 。|Món này rất ngon.
+@19|Số lớn và lượng từ|百、千 + lượng từ
+> 一百 = 100, 一千 = 1000, 三百五十 = 350. Lượng từ: 件 (áo, việc), 张 (tờ, tấm), 公斤 (kg).
+- 这 件 衣服 三百 块 。|Chiếc áo này ba trăm đồng.
+- 太 贵 了 ， 便宜 一点儿 吧 。|Đắt quá, rẻ một chút đi.
+- 我 买 两 张 票 。|Tôi mua hai vé.
+- 西瓜 多少 钱 一 公斤 ？|Dưa hấu bao nhiêu tiền một cân?
+@20|Khoảng cách với 离 và 从…到|A 离 B 远/近
+> "A 离 B 很远" = A cách B rất xa. "从…到…" = từ … đến … .
+- 我 家 离 学校 很 近 。|Nhà tôi cách trường rất gần.
+- 从 这儿 到 机场 远 吗 ？|Từ đây đến sân bay có xa không?
+- 往 左边 走 。|Đi về phía bên trái.
+- 商店 在 学校 旁边 。|Cửa hàng ở bên cạnh trường học.
+@21|Bổ ngữ xu hướng 来/去|Động từ + 来/去
+> "进来" = đi vào (về phía người nói), "出去" = đi ra (xa người nói). "欢迎" = chào mừng.
+- 请 进 ！|Mời vào!
+- 欢迎 你 来 中国 ！|Chào mừng bạn đến Trung Quốc!
+- 他 出去 了 。|Anh ấy ra ngoài rồi.
+- 我 想 坐 船 去 旅游 。|Tôi muốn đi du lịch bằng thuyền.
+@22|So sánh nhất với 最 và mức độ với 非常|最/非常 + tính từ
+> "最" = nhất; "非常" = vô cùng; "真" = thật là.
+- 我 最 喜欢 红 色 。|Tôi thích màu đỏ nhất.
+- 她 的 眼睛 非常 漂亮 。|Mắt cô ấy vô cùng đẹp.
+- 我 今天 非常 快乐 ！|Hôm nay tôi vô cùng vui!
+- 你 哥哥 真 高 ！|Anh trai bạn cao thật!
+@23|Cảm thấy với 觉得 và 也|觉得 + nhận xét
+> "觉得" = cảm thấy/nghĩ rằng. "也" = cũng, đặt TRƯỚC động từ/tính từ, giống "cũng" trong tiếng Việt (我也很忙 = Tôi cũng rất bận). Không đặt 也 trước chủ ngữ hay cuối câu: "Tôi cũng vậy" = 我也是.
+- 我 觉得 很 累 。|Tôi cảm thấy rất mệt.
+- 我 也 很 忙 。|Tôi cũng rất bận.
+- 他 生病 了 ， 要 吃 药 。|Anh ấy bị ốm rồi, phải uống thuốc.
+- 明天 是 晴 天 。|Ngày mai trời nắng.
+@24|Bổ ngữ kết quả|Động từ + 懂/完/错
+> Động từ + kết quả: 听懂 (nghe hiểu), 看完 (xem xong), 写错 (viết sai). Phủ định dùng 没: 我没听懂.
+- 你 听 懂 了 吗 ？|Bạn nghe hiểu chưa?
+- 我 没 听 懂 。|Tôi nghe chưa hiểu.
+- 这 个 字 是 什么 意思 ？|Chữ này nghĩa là gì?
+- 我 可以 问 一 个 问题 吗 ？|Tôi có thể hỏi một câu không?
+@25|Câu kiêm ngữ với 让 và hai tân ngữ với 给|让 + người + động từ
+> "让 A 做 B" = để/bảo A làm B. "给/告诉/送 + người + vật": 他给我一本书.
+- 老师 让 我们 读 书 。|Giáo viên bảo chúng tôi đọc sách.
+- 请 告诉 我 你 的 名字 。|Hãy cho tôi biết tên của bạn.
+- 我 给 你 介绍 我 的 朋友 。|Tôi giới thiệu với bạn người bạn của tôi.
+- 你 知道 他 在 哪儿 吗 ？|Bạn có biết anh ấy ở đâu không?
+@26|Số thứ tự với 第 và 快…了|第 + số / 快…了
+> "第一" = thứ nhất. "快…了" = sắp … rồi: 快到了 (sắp đến rồi).
+- 这 是 我 第一 次 来 中国 。|Đây là lần đầu tôi đến Trung Quốc.
+- 快 八 点 了 ， 我们 开始 吧 。|Sắp 8 giờ rồi, chúng ta bắt đầu thôi.
+- 大家 好 ！|Chào mọi người!
+- 我 送 你 一 个 手表 。|Tôi tặng bạn một chiếc đồng hồ.
+@27|Quan hệ nhân quả và chuyển ý|因为…所以… / …但是…
+> "因为…所以…" = vì … nên … . "但是" = nhưng. "别" + động từ = đừng.
+- 因为 下雨 ， 所以 我 没 去 。|Vì trời mưa nên tôi không đi.
+- 汉语 很 有 意思 ， 但是 我 很 忙 。|Tiếng Trung rất thú vị nhưng tôi rất bận.
+- 别 说话 ！|Đừng nói chuyện!
+- 我 希望 你 可以 来 。|Tôi hi vọng bạn có thể đến.
+@28|So sánh hơn với 比 và bổ ngữ mức độ 得|A 比 B + tính từ / V + 得 + nhận xét
+> "A 比 B 高" = A cao hơn B (không thêm 很). Đánh giá hành động: 他说得很好 = anh ấy nói rất tốt. "再" = lại (tương lai), "还" = còn/vẫn.
+- 哥哥 比 我 高 。|Anh trai cao hơn tôi.
+- 你 汉语 说 得 很 好 ！|Bạn nói tiếng Trung rất tốt!
+- 请 再 说 一 次 。|Xin nói lại một lần nữa.
+- 我 吃 了 饭 就 去 。|Tôi ăn cơm xong là đi ngay.
+@29|Xưng hô với người lớn tuổi|Quan hệ + 的 + người
+> Người Trung Quốc thường gọi người lạ lớn tuổi là 阿姨 (cô), 叔叔 (chú), 爷爷 (ông), 奶奶 (bà). 的 nối người sở hữu: 我的同事.
+- 这 是 我 的 同事 。|Đây là đồng nghiệp của tôi.
+- 阿姨 ， 您 好 ！|Chào cô ạ!
+- 我 爷爷 奶奶 住 在 北京 。|Ông bà nội tôi sống ở Bắc Kinh.
+@30|Câu chủ vị làm vị ngữ|A + bộ phận + tính từ
+> Miêu tả bộ phận cơ thể: 他个子很高 (anh ấy dáng người cao), 她头发很长 (tóc cô ấy dài).
+- 她 头发 很 长 。|Tóc cô ấy rất dài.
+- 我 弟弟 比 我 瘦 。|Em trai tôi gầy hơn tôi.
+- 他 戴 着 眼镜 。|Anh ấy đeo kính.
+@31|Mức độ với 有点儿 và 一点儿|有点儿 + tính từ / tính từ + 一点儿
+> "有点儿 + tính từ" = hơi … (thường ý không hài lòng): 有点儿疼. "tính từ + 一点儿" = … hơn một chút: 好一点儿.
+- 我 头 有点儿 疼 。|Tôi hơi đau đầu.
+- 你 发烧 了 ， 去 医院 检查 一下 吧 。|Bạn sốt rồi, đi bệnh viện kiểm tra chút đi.
+- 我 现在 好 一点儿 了 。|Bây giờ tôi đỡ hơn chút rồi.
+- 我 饿 了 。|Tôi đói rồi.
+@32|Lượng từ của quần áo|双、条、件 + quần áo
+> 一件衬衫 (một chiếc sơ mi), 一条裙子/裤子 (một chiếc váy/quần), 一双鞋 (một đôi giày), 一顶帽子.
+- 我 想 买 一 双 鞋 。|Tôi muốn mua một đôi giày.
+- 这 条 裙子 是 蓝 色 的 。|Chiếc váy này màu xanh lam.
+- 我 可以 换 一 件 吗 ？|Tôi có thể đổi chiếc khác không?
+@33|Cấu trúc 是…的 nhấn mạnh|是 + chi tiết + 的
+> "是…的" nhấn mạnh thời gian, nơi chốn, cách thức của việc ĐÃ xảy ra: 我是昨天来的 (Tôi đến hôm qua).
+- 这 个 蛋糕 是 妈妈 做 的 。|Chiếc bánh này là mẹ làm.
+- 我 是 坐 出租车 来 的 。|Tôi đến bằng taxi.
+- 这 种 葡萄 很 甜 。|Loại nho này rất ngọt.
+@34|Câu chữ 把 (cơ bản)|Chủ ngữ + 把 + tân ngữ + động từ + kết quả
+> "把" đưa tân ngữ lên trước động từ để nói mình XỬ LÝ nó thế nào: 把门关上 (đóng cửa lại). Động từ sau 把 phải có thành phần đi kèm.
+- 请 把 牛奶 放 在 冰箱 里 。|Hãy để sữa vào tủ lạnh.
+- 我 把 碗 洗 干净 了 。|Tôi đã rửa sạch bát rồi.
+- 洗手间 在 哪儿 ？|Nhà vệ sinh ở đâu?
+@35|Bổ ngữ kết quả 干净/好|Động từ + 干净/好/完
+> 打扫干净 (quét dọn sạch sẽ), 准备好 (chuẩn bị xong), 搬完 (chuyển xong).
+- 房间 打扫 干净 了 。|Phòng đã quét dọn sạch rồi.
+- 我 家 在 五 层 。|Nhà tôi ở tầng năm.
+- 请 把 灯 关 了 。|Hãy tắt đèn đi.
+@36|Câu tồn tại với 有|Nơi chốn + 有 + vật
+> "Nơi + 有 + vật" = ở đâu đó có cái gì: 附近有一个超市 (Gần đây có một siêu thị).
+- 附近 有 银行 吗 ？|Gần đây có ngân hàng không?
+- 这 个 城市 有 很 多 公园 。|Thành phố này có rất nhiều công viên.
+- 我 常常 去 图书馆 看 书 。|Tôi thường đến thư viện đọc sách.
+@37|Câu với 经过 và 离开|经过 + nơi / 离开 + nơi
+> Diễn tả tuyến đường: 经过银行 (đi qua ngân hàng). "骑自行车" = đi xe đạp (động từ 骑 vì ngồi cưỡi lên).
+- 我 每 天 骑 自行车 上班 。|Mỗi ngày tôi đi xe đạp đi làm.
+- 去 火车站 要 经过 那 个 公园 。|Đến ga tàu phải đi qua công viên kia.
+- 他 已经 离开 北京 了 。|Anh ấy đã rời Bắc Kinh rồi.
+@38|Kinh nghiệm với 过|Động từ + 过
+> "过" sau động từ = đã từng: 我去过中国 (Tôi từng đến Trung Quốc). Phủ định: 没 + V + 过.
+- 你 去 过 中国 吗 ？|Bạn đã từng đến Trung Quốc chưa?
+- 我 没 去 过 。|Tôi chưa từng đi.
+- 别 忘 了 带 护照 。|Đừng quên mang hộ chiếu.
+@39|Sự thay đổi với 了 và 越来越|越来越 + tính từ
+> "越来越…" = càng ngày càng…: 天气越来越冷了. "了" cuối câu báo trạng thái thay đổi: 春天了 (Xuân đến rồi).
+- 天气 越来越 冷 了 。|Thời tiết càng ngày càng lạnh.
+- 北京 的 秋天 最 漂亮 。|Mùa thu ở Bắc Kinh đẹp nhất.
+- 今天 刮 风 了 。|Hôm nay trời nổi gió rồi.
+@40|Trợ từ 的 bổ nghĩa cho danh từ|Định ngữ + 的 + danh từ
+> Phần bổ nghĩa đứng TRƯỚC danh từ (ngược tiếng Việt): 漂亮的花 = hoa đẹp; 我买的书 = sách tôi mua.
+- 这 是 我 买 的 书 。|Đây là quyển sách tôi mua.
+- 公园 里 有 很 多 漂亮 的 花 。|Trong công viên có nhiều hoa đẹp.
+- 周末 我们 去 爬山 吧 。|Cuối tuần chúng ta đi leo núi nhé.
+@41|Giờ với 半 và 刻; trước–sau|… 以前 / … 以后
+> 两点半 = 2 giờ rưỡi, 三点一刻 = 3 giờ 15. "V以前/以后" = trước/sau khi làm gì: 吃饭以后.
+- 现在 两 点 半 。|Bây giờ là 2 giờ rưỡi.
+- 吃 饭 以后 我 去 散步 。|Sau khi ăn tôi đi dạo.
+- 请 等 一会儿 。|Xin đợi một lát.
+- 我 马上 来 。|Tôi đến ngay.
+@42|Bổ ngữ khả năng (cơ bản)|V + 得/不 + kết quả
+> 听得懂 (nghe hiểu được), 看不见 (không nhìn thấy được), 做不完 (làm không xong).
+- 作业 太 多 了 ， 我 做 不{bu} 完 。|Bài tập nhiều quá, tôi làm không xong.
+- 你 看 得 见 黑板 吗 ？|Bạn nhìn thấy bảng không?
+- 考试 以前 要 好好 复习 。|Trước khi thi phải ôn tập kỹ.
+@43|Hai kiểu "dễ/khó"|很容易/很难 + động từ
+> "容易 + V" = dễ làm gì, "难 + V" = khó làm gì: 汉字很难写 (chữ Hán khó viết).
+- 汉字 很 难 写 ， 但是 很 有 意思 。|Chữ Hán khó viết nhưng rất thú vị.
+- 老师 讲 得 很 清楚 。|Thầy giảng rất rõ ràng.
+- 我 的 汉语 水平 提高 了 。|Trình độ tiếng Trung của tôi đã được nâng cao.
+@44|Có hứng thú với|对 + … + 感兴趣 / 有兴趣
+> "对…感兴趣" = hứng thú với…: 我对音乐感兴趣.
+- 我 对 中国 音乐 很 感 兴趣 。|Tôi rất hứng thú với âm nhạc Trung Quốc.
+- 你 的 爱好 是 什么 ？|Sở thích của bạn là gì?
+- 他 参加 了 这 次 比赛 。|Anh ấy đã tham gia cuộc thi lần này.
+@45|Diễn tả cảm xúc|让 + người + cảm xúc
+> "这件事让我很生气" = Chuyện này khiến tôi rất tức giận. "别着急" = đừng sốt ruột, "别担心" = đừng lo.
+- 别 担心 ， 我 没 事 。|Đừng lo, tôi không sao.
+- 她 是 一 个 很 热情 的 人 。|Cô ấy là một người rất nhiệt tình.
+- 他 学习 很 努力 。|Anh ấy học rất chăm chỉ.
+@46|Đối với ai đó|对 + người + 很 + tính từ
+> "对" = đối với: 老师对我们很关心 (thầy rất quan tâm chúng tôi). "愿意" = bằng lòng, "敢" = dám.
+- 妈妈 对 我 很 关心 。|Mẹ rất quan tâm đến tôi.
+- 我 相信 你 。|Tôi tin bạn.
+- 你 习惯 这儿 的 生活 了 吗 ？|Bạn đã quen cuộc sống ở đây chưa?
+- 路 上 小心 ！|Đi đường cẩn thận nhé!
+@47|Lời chúc với 祝|祝 + người + lời chúc
+> 祝你生日快乐 (Chúc bạn sinh nhật vui vẻ), 祝你身体健康 (Chúc bạn khỏe mạnh).
+- 祝 你 身体 健康 ！|Chúc bạn sức khỏe!
+- 会议 几 点 结束 ？|Mấy giờ cuộc họp kết thúc?
+- 对不起 ， 我 迟到 了 。|Xin lỗi, tôi đến muộn.
+@48|Nên và phải|应该/必须 + động từ
+> "应该" = nên; "必须" = bắt buộc phải; "打算" = dự định; "需要" = cần.
+- 你 应该 多 休息 。|Bạn nên nghỉ ngơi nhiều.
+- 我 打算 明年 去 中国 。|Tôi dự định năm sau đi Trung Quốc.
+- 这 个 问题 怎么 解决 ？|Vấn đề này giải quyết thế nào?
+@49|Càng … càng …|越 A 越 B
+> "越 A 越 B" = càng A càng B: 越学越有意思. "更" = càng, hơn nữa. "比较" = tương đối.
+- 汉语 越 学 越 有 意思 。|Tiếng Trung càng học càng thú vị.
+- 他 总是 很 早 起床 。|Anh ấy luôn dậy rất sớm.
+- 今天 比 昨天 更 冷 。|Hôm nay còn lạnh hơn hôm qua.
+- 我 一定 会 来 。|Tôi nhất định sẽ đến.
+@50|Các cặp liên từ|虽然…但是… / 如果…就…
+> "虽然…但是…" = tuy … nhưng … . "如果…就…" = nếu … thì … . "还是" dùng trong câu hỏi lựa chọn, "或者" dùng trong câu kể.
+- 虽然 很 累 ， 但是 我 很 高兴 。|Tuy mệt nhưng tôi rất vui.
+- 如果 明天 下雨 ， 我 就 不 去 了 。|Nếu mai mưa thì tôi không đi nữa.
+- 你 喝 茶 还是 喝 咖啡 ？|Bạn uống trà hay cà phê?
+- 除了 汉语 ， 我 还 会 说 英语 。|Ngoài tiếng Trung, tôi còn biết nói tiếng Anh.
+@51|Câu bị động với 被|A + 被 + B + động từ + kết quả
+> "被" = bị: 我的自行车被人骑走了 (xe đạp của tôi bị người ta lấy đi). "A 跟 B 一样" = A giống B.
+- 我 的 蛋糕 被 弟弟 吃 了 。|Bánh của tôi bị em trai ăn mất.
+- 我 跟 你 一样 高 。|Tôi cao bằng bạn.
+- 他 高兴 地 说 。|Anh ấy vui vẻ nói.
+- 为了 学 好 汉语 ， 我 每 天 练习 。|Để học tốt tiếng Trung, tôi luyện tập mỗi ngày.
+@52|Cho rằng và tưởng rằng|认为 / 以为
+> "认为" = cho rằng (quan điểm). "以为" = tưởng rằng (nhưng thực tế không phải).
+- 我 以为 你 是 老师 。|Tôi cứ tưởng bạn là giáo viên.
+- 我 认为 这 个 办法 很 好 。|Tôi cho rằng cách này rất tốt.
+- 我 忘记 他 的 名字 了 。|Tôi quên tên anh ấy rồi.
+@53|Giúp đỡ: 帮忙 và 帮助|帮 + người + động từ
+> "帮我拿一下" = giúp tôi cầm một chút. "帮忙" không mang tân ngữ: 请你帮个忙.
+- 你 能 帮 我 一下 吗 ？|Bạn giúp tôi một chút được không?
+- 我 可以 借 你 的 铅笔 吗 ？|Tôi mượn bút chì của bạn được không?
+- 我 去 机场 接 朋友 。|Tôi đi sân bay đón bạn.
+@54|Tiền tệ: 块/毛 và 元/角|… 块 … 毛
+> Khẩu ngữ: 块 – 毛 – 分; văn viết: 元 – 角 – 分. 一万 = 10.000.
+- 一共 多少 钱 ？|Tổng cộng bao nhiêu tiền?
+- 一共 十五 块 五 。|Tổng cộng 15 đồng rưỡi.
+- 这 种 苹果 很 好吃 。|Loại táo này rất ngon.
+@55|Kể chuyện: trình tự sự việc|先…然后… / 终于
+> "先 A，然后 B" = trước tiên A, sau đó B. "终于" = cuối cùng (sau khi chờ đợi). "突然" = đột nhiên.
+- 我 先 洗澡 ， 然后 吃 饭 。|Tôi tắm trước rồi mới ăn cơm.
+- 他 终于 来 了 ！|Cuối cùng anh ấy cũng đến!
+- 外面 突然 下雨 了 。|Bên ngoài đột nhiên mưa.
+- 学习 汉语 最 重要 的 是 每 天 练习 。|Điều quan trọng nhất khi học tiếng Trung là luyện tập mỗi ngày.

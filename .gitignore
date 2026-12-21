@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+test/bench-out/
+node_modules/
+*.zip
+.DS_Store

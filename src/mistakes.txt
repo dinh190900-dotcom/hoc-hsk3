@@ -1,0 +1,63 @@
+# Lỗi hay gặp của người Việt: bài|câu sai|câu đúng|giải thích. Chữ Hán cách nhau bằng dấu cách.
+1|我 是 好 。|我 很 好 。|"Tôi khỏe" không dùng 是. Trước tính từ thường thêm 很 (ở đây gần như không mang nghĩa "rất").
+2|我 是 人 越南 。|我 是 越南 人 。|Tiếng Việt nói "người Việt Nam", tiếng Trung đặt từ bổ nghĩa TRƯỚC: 越南人.
+2|你 是 中国 人 吗 不 ？|你 是 中国 人 吗 ？|Câu hỏi có-không chỉ cần thêm 吗 ở cuối, không thêm "không" như tiếng Việt.
+3|二 个 人|两 个 人|Trước lượng từ, số 2 đọc và viết là 两, không dùng 二.
+4|我 不 有 孩子 。|我 没 有 孩子 。|Phủ định của 有 luôn là 没有, không bao giờ là 不有.
+4|三 人|三 个 人|Giữa số và danh từ phải có lượng từ, thường dùng 个.
+5|今天 是 日 五 月 八|今天 是 五 月 八 日|Ngày tháng đi từ lớn đến nhỏ: năm → tháng → ngày, ngược với tiếng Việt.
+6|我 工作 上午 八 点 。|我 上午 八 点 工作 。|Thời gian đứng TRƯỚC động từ, không đặt cuối câu như tiếng Việt.
+7|我 学习 在 学校 。|我 在 学校 学习 。|Nơi chốn (在 + nơi) đứng trước động từ.
+8|我 想 不 去 。|我 不 想 去 。|Phủ định đặt TRƯỚC 想: 不想去 là "không muốn đi". Không nói 想不去.
+9|我 请 喝 茶 你 。|我 请 你 喝 茶 。|Người được mời đứng ngay sau 请: 请 + người + việc làm.
+10|这 个 钱 多少 ？|这 个 多少 钱 ？|Hỏi giá luôn nói 多少钱, không đảo thành "tiền bao nhiêu" (钱多少).
+11|书 有 在 桌子 上 。|书 在 桌子 上 。|"Sách ở trên bàn" chỉ cần 在. Không dùng 有 và 在 cùng lúc.
+11|书 在 上 桌子 。|书 在 桌子 上 。|Từ chỉ phương vị (上, 里, 下) đứng SAU danh từ: 桌子上 = trên bàn.
+12|你 去 怎么 学校 ？|你 怎么 去 学校 ？|怎么 (bằng cách nào) đứng TRƯỚC động từ: 怎么去 = đi bằng cách nào.
+13|今天 是 很 冷 。|今天 很 冷 。|Câu có tính từ làm vị ngữ không dùng 是.
+13|她 漂亮 很 。|她 很 漂亮 。|很 đứng TRƯỚC tính từ, không đặt sau như "đẹp lắm".
+14|你 是 谁 吗 ？|你 是 谁 ？|Câu đã có từ để hỏi (谁, 什么, 哪儿) thì không thêm 吗.
+15|我 贵 姓 王 。|我 姓 王 。|贵姓 chỉ dùng khi hỏi lịch sự (您贵姓？); khi trả lời chỉ nói 我姓….
+16|他 正在 睡觉 了 。|他 正在 睡觉 呢 。|Đang làm gì (正在) không đi với 了; cuối câu có thể thêm 呢.
+17|我 一 个 小时 学习 。|我 学习 一 个 小时 。|Thời lượng (bao lâu) đứng SAU động từ, khác với thời điểm (đứng trước).
+18|我们 走 吧 吗 ？|我们 走 吧 。|吧 đã là lời đề nghị, không thêm 吗.
+20|我 家 离 学校 是 很 近 。|我 家 离 学校 很 近 。|Câu 离…近/远 không dùng 是.
+22|她 最 非常 漂亮 。|她 非常 漂亮 。|最 (nhất) và 非常 (vô cùng) không đi cùng nhau, chọn một.
+24|我 没 听 懂 了 。|我 没 听 懂 。|Câu phủ định với 没 không có 了 ở cuối.
+25|我 给 一 本 书 他 。|我 给 他 一 本 书 。|Người nhận đứng trước đồ vật: 给 + người + vật.
+27|因为 下雨 ， 但是 我 没 去 。|因为 下雨 ， 所以 我 没 去 。|因为 đi với 所以; 但是 dùng cho ý trái ngược.
+28|我 比 他 很 高 。|我 比 他 高 。|Trong câu so sánh 比, không dùng 很 trước tính từ.
+28|他 跑 得 快 很 。|他 跑 得 很 快 。|Sau 得 là lời nhận xét, 很 vẫn đứng TRƯỚC tính từ: 跑得很快.
+30|他 的 个子 是 很 高 。|他 个子 很 高 。|Câu "ai đó + bộ phận + tính từ" không dùng 是, thường bỏ cả 的.
+31|今天 一点儿 冷 。|今天 有点儿 冷 。|Đứng TRƯỚC tính từ (hơi lạnh, thường là ý không hài lòng) dùng 有点儿; 一点儿 đứng SAU tính từ khi so sánh: 便宜一点儿.
+32|一 个 裤子|一 条 裤子|Quần dùng lượng từ 条, áo dùng 件, giày dùng 双, không dùng 个 cho mọi thứ.
+33|我 是 坐 飞机 来 了 。|我 是 坐 飞机 来 的 。|Nhấn mạnh cách thức, thời gian của việc đã xảy ra dùng 是…的, không dùng 了.
+34|我 把 书 。|我 把 书 放 在 桌子 上 。|Sau 把 + vật phải có động từ VÀ kết quả (để ở đâu, làm xong ra sao), không dừng ở tân ngữ.
+35|我 洗 衣服 干净 了 。|我 把 衣服 洗 干净 了 。|Bổ ngữ kết quả đứng NGAY sau động từ: 洗干净 (giặt sạch). Có tân ngữ thì dùng 把 hoặc đặt tân ngữ ra sau: 洗干净衣服.
+36|桌子 上 是 有 一 本 书 。|桌子 上 有 一 本 书 。|"Ở đâu có gì" chỉ cần 有, không thêm 是.
+38|我 去 过 了 北京 。|我 去 过 北京 。|Kể kinh nghiệm dùng 过 là đủ, không thêm 了 sau 过. Phủ định là 没去过.
+38|我 不 去 过 中国 。|我 没 去 过 中国 。|Phủ định kinh nghiệm dùng 没 + động từ + 过, không dùng 不.
+39|天气 越来越 很 冷 。|天气 越来越 冷 。|越来越 đã có nghĩa "ngày càng", không thêm 很 hay 非常 phía sau.
+40|我 买 衣服 的 很 漂亮 。|我 买 的 衣服 很 漂亮 。|Phần bổ nghĩa + 的 đứng TRƯỚC danh từ: 我买的衣服 = quần áo tôi mua (tiếng Việt đặt sau).
+41|以前 吃饭 ， 我 洗 手 。|吃饭 以前 ， 我 洗 手 。|以前/以后 đứng SAU sự việc: 吃饭以前 = trước khi ăn cơm.
+42|我 不 能 听 懂 。|我 听 不{bu} 懂 。|"Nghe không hiểu (nổi)" người Trung nói bằng bổ ngữ khả năng 听不懂: 不 nằm giữa động từ và kết quả, đọc nhẹ "bu".
+43|这 个 问题 很 容易 回答 了 。|这 个 问题 很 容易 回答 。|容易/难 + động từ nói về tính chất, không cần 了 ở cuối.
+44|我 感兴趣 对 音乐 。|我 对 音乐 感兴趣 。|对 + điều gì đó đứng TRƯỚC 感兴趣: 对音乐感兴趣 = có hứng thú với âm nhạc.
+45|这 件 事 让 我 是 很 高兴 。|这 件 事 让 我 很 高兴 。|让 + người + cảm xúc, không thêm 是 trước tính từ.
+46|老师 很 好 对 我 。|老师 对 我 很 好 。|对 + người đứng TRƯỚC tính từ: 对我很好 = tốt với tôi.
+47|祝 你 生日 快乐 了 ！|祝 你 生日 快乐 ！|Lời chúc với 祝 không thêm 了 ở cuối.
+48|你 应该 不 去 。|你 不 应该 去 。|Phủ định đặt 不 TRƯỚC 应该: 不应该去 = không nên đi.
+49|雨 越 下 越 很 大 。|雨 越 下 越 大 。|Sau 越 đặt thẳng tính từ, không thêm 很.
+50|虽然 很 累 ， 所以 我 还 工作 。|虽然 很 累 ， 但是 我 还 工作 。|虽然 (tuy) đi với 但是 (nhưng); 所以 đi với 因为.
+50|如果 明天 下雨 ， 我 就 不 去 了 吗 。|如果 明天 下雨 ， 我 就 不 去 了 。|如果…就… là câu kể giả định, không thêm 吗 ở cuối.
+51|我 的 自行车 被 骑 走 了 别人 。|我 的 自行车 被 别人 骑 走 了 。|Người làm đứng NGAY sau 被, động từ và kết quả theo sau: 被别人骑走了.
+52|我 认为 他 是 学生 ， 其实 他 是 老师 。|我 以为 他 是 学生 ， 其实 他 是 老师 。|"Tưởng là… hóa ra không phải" dùng 以为; 认为 là ý kiến mình cho là đúng.
+53|你 能 帮忙 我 吗 ？|你 能 帮 我 吗 ？|帮忙 không mang tân ngữ trực tiếp; nói 帮我 hoặc 帮我的忙.
+54|二 块 钱|两 块 钱|Trước 块 (đồng), số 2 dùng 两. Nói giá có thể gọn: 三块五 = 3,5 tệ.
+55|我 先 吃饭 ， 以后 看 书 。|我 先 吃饭 ， 然后 看 书 。|"Trước… sau đó…" dùng 先…然后…; 以后 đứng sau sự việc.
+19|我 买 一 个 衣服 。|我 买 一 件 衣服 。|Quần áo dùng lượng từ 件, không dùng 个 cho mọi thứ.
+21|他 进 来 房间 。|他 进 房间 来 。|Nơi chốn đặt TRƯỚC 来/去: 进房间来, không nói 进来房间.
+23|我 累 也 。|我 也 累 。|也 ("cũng") đứng trước động từ hay tính từ, không để cuối câu như "nữa" trong tiếng Việt.
+26|我 的 生日 快 到 。|我 的 生日 快 到 了 。|Mẫu "sắp…" là 快…了: phải có 了 ở cuối.
+29|好 阿姨 ！|阿姨 好 ！|Chào người lớn: cách gọi + 好. Không đặt 好 lên trước như "chào cô".
+37|我 离开 从 家 。|我 离开 家 。|离开 nhận thẳng nơi chốn, không thêm 从.

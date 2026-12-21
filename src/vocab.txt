@@ -1,0 +1,664 @@
+# 1|1|Chào hỏi
+你|nǐ|nhĩ|bạn, anh, chị (ngôi thứ hai)
+我|wǒ|ngã|tôi
+他|tā|tha|anh ấy, ông ấy
+她|tā|tha|cô ấy, bà ấy
+好|hǎo|hảo|tốt, khỏe, được
+谢谢|xièxie|tạ tạ|cảm ơn
+不客气|bú kèqi|bất khách khí|đừng khách sáo, không có gì
+对不起|duìbuqǐ|đối bất khởi|xin lỗi
+没关系|méi guānxi|một quan hệ|không sao
+再见|zàijiàn|tái kiến|tạm biệt
+很|hěn|ngận|rất
+# 2|1|Giới thiệu bản thân
+叫|jiào|khiếu|gọi, tên là
+什么|shénme|thập ma|cái gì
+名字|míngzi|danh tự|tên
+是|shì|thị|là
+不|bù|bất|không
+人|rén|nhân|người
+中国|Zhōngguó|Trung Quốc|Trung Quốc
+吗|ma|ma|không? (trợ từ nghi vấn)
+呢|ne|ni|thì sao? còn…? (trợ từ)
+我们|wǒmen|ngã môn|chúng tôi, chúng ta
+认识|rènshi|nhận thức|quen biết
+的|de|đích|của (trợ từ sở hữu)
+这|zhè|giá|này, đây
+越南|Yuènán|Việt Nam|Việt Nam
+# 3|1|Số đếm
+一|yī|nhất|một
+二|èr|nhị|hai
+三|sān|tam|ba
+四|sì|tứ|bốn
+五|wǔ|ngũ|năm
+六|liù|lục|sáu
+七|qī|thất|bảy
+八|bā|bát|tám
+九|jiǔ|cửu|chín
+十|shí|thập|mười
+# 4|1|Gia đình
+家|jiā|gia|nhà, gia đình
+爸爸|bàba|bá bá|bố
+妈妈|māma|ma ma|mẹ
+儿子|érzi|nhi tử|con trai
+女儿|nǚ'ér|nữ nhi|con gái
+有|yǒu|hữu|có
+没|méi|một|không (có), chưa
+几|jǐ|kỉ|mấy
+个|gè|cá|cái, chiếc (lượng từ chung)
+和|hé|hòa|và, với
+在|zài|tại|ở; đang
+你们|nǐmen|nhĩ môn|các bạn
+他们|tāmen|tha môn|họ, bọn họ
+# 5|1|Ngày tháng, tuổi tác
+岁|suì|tuế|tuổi
+多少|duōshao|đa thiểu|bao nhiêu
+零|líng|linh|số không
+年|nián|niên|năm
+月|yuè|nguyệt|tháng; mặt trăng
+日|rì|nhật|ngày; mặt trời
+今天|jīntiān|kim thiên|hôm nay
+明天|míngtiān|minh thiên|ngày mai
+昨天|zuótiān|tạc thiên|hôm qua
+星期|xīngqī|tinh kỳ|tuần, thứ
+# 6|1|Giờ giấc
+现在|xiànzài|hiện tại|bây giờ
+点|diǎn|điểm|giờ; điểm, chút
+分钟|fēnzhōng|phân chung|phút
+上午|shàngwǔ|thượng ngọ|buổi sáng
+中午|zhōngwǔ|trung ngọ|buổi trưa
+下午|xiàwǔ|hạ ngọ|buổi chiều
+时候|shíhou|thời hậu|lúc, khi
+了|le|liễu|rồi (trợ từ hoàn thành)
+睡觉|shuìjiào|thụy giác|đi ngủ
+工作|gōngzuò|công tác|làm việc; công việc
+# 7|1|Trường học
+学校|xuéxiào|học hiệu|trường học
+学生|xuésheng|học sinh|học sinh
+老师|lǎoshī|lão sư|giáo viên
+同学|tóngxué|đồng học|bạn học
+学习|xuéxí|học tập|học
+汉语|Hànyǔ|Hán ngữ|tiếng Hán, tiếng Trung
+字|zì|tự|chữ
+写|xiě|tả|viết
+读|dú|độc|đọc
+书|shū|thư|sách
+本|běn|bản|quyển (lượng từ)
+# 8|1|Sở thích
+朋友|péngyou|bằng hữu|bạn bè
+喜欢|xǐhuan|hỉ hoan|thích
+爱|ài|ái|yêu
+看|kàn|khán|xem, nhìn
+听|tīng|thính|nghe
+说话|shuōhuà|thuyết thoại|nói chuyện
+会|huì|hội|biết (làm gì); sẽ
+能|néng|năng|có thể
+想|xiǎng|tưởng|muốn; nhớ; nghĩ
+高兴|gāoxìng|cao hứng|vui vẻ
+猫|māo|miêu|con mèo
+狗|gǒu|cẩu|con chó
+说|shuō|thuyết|nói
+# 9|1|Ăn uống
+吃|chī|ngật|ăn
+喝|hē|hát|uống
+菜|cài|thái|món ăn; rau
+米饭|mǐfàn|mễ phạn|cơm
+茶|chá|trà|trà
+水|shuǐ|thủy|nước
+水果|shuǐguǒ|thủy quả|hoa quả
+苹果|píngguǒ|bình quả|quả táo
+杯子|bēizi|bôi tử|cái cốc
+饭馆|fànguǎn|phạn quán|quán ăn
+请|qǐng|thỉnh|mời; xin
+# 10|1|Mua sắm
+买|mǎi|mãi|mua
+商店|shāngdiàn|thương điếm|cửa hàng
+钱|qián|tiền|tiền
+块|kuài|khối|đồng (tiền); miếng
+多|duō|đa|nhiều
+少|shǎo|thiểu|ít
+东西|dōngxi|đông tây|đồ vật
+衣服|yīfu|y phục|quần áo
+那|nà|na|kia, đó
+哪|nǎ|na|nào
+些|xiē|ta|một số, những
+一点儿|yìdiǎnr|nhất điểm nhi|một chút, một ít
+# 11|1|Vị trí, đồ vật
+里|lǐ|lý|trong
+上|shàng|thượng|trên; lên
+下|xià|hạ|dưới; xuống
+前面|qiánmiàn|tiền diện|phía trước
+后面|hòumiàn|hậu diện|phía sau
+桌子|zhuōzi|trác tử|cái bàn
+椅子|yǐzi|ỷ tử|cái ghế
+电脑|diànnǎo|điện não|máy tính
+电视|diànshì|điện thị|ti vi
+哪儿|nǎr|na nhi|ở đâu
+这儿|zhèr|giá nhi|ở đây
+那儿|nàr|na nhi|ở đó
+# 12|1|Đi lại
+去|qù|khứ|đi
+来|lái|lai|đến
+回|huí|hồi|về
+坐|zuò|tọa|ngồi; đi (xe)
+出租车|chūzūchē|xuất tô xa|taxi
+飞机|fēijī|phi cơ|máy bay
+火车站|huǒchēzhàn|hỏa xa trạm|ga tàu hỏa
+北京|Běijīng|Bắc Kinh|Bắc Kinh
+开|kāi|khai|mở; lái (xe)
+住|zhù|trú|ở, sống
+怎么|zěnme|chẩm ma|thế nào, sao
+# 13|1|Thời tiết
+天气|tiānqì|thiên khí|thời tiết
+冷|lěng|lãnh|lạnh
+热|rè|nhiệt|nóng
+下雨|xiàyǔ|hạ vũ|mưa
+太|tài|thái|quá
+都|dōu|đô|đều
+怎么样|zěnmeyàng|chẩm ma dạng|thế nào
+大|dà|đại|to, lớn
+小|xiǎo|tiểu|nhỏ
+漂亮|piàoliang|phiêu lượng|đẹp
+# 14|1|Nghề nghiệp, gọi điện
+医生|yīshēng|y sinh|bác sĩ
+医院|yīyuàn|y viện|bệnh viện
+先生|xiānsheng|tiên sinh|ông, ngài; chồng
+小姐|xiǎojiě|tiểu thư|cô (gọi phụ nữ trẻ)
+谁|shéi|thùy|ai
+喂|wéi|uy|a lô
+打电话|dǎ diànhuà|đả điện thoại|gọi điện thoại
+电影|diànyǐng|điện ảnh|phim
+看见|kànjiàn|khán kiến|nhìn thấy
+做|zuò|tố|làm
+# 15|2|Gia đình mở rộng
+哥哥|gēge|ca ca|anh trai
+姐姐|jiějie|tỉ tỉ|chị gái
+弟弟|dìdi|đệ đệ|em trai
+妹妹|mèimei|muội muội|em gái
+丈夫|zhàngfu|trượng phu|chồng
+妻子|qīzi|thê tử|vợ
+孩子|háizi|hài tử|đứa trẻ, con
+男人|nánrén|nam nhân|đàn ông
+女人|nǚrén|nữ nhân|phụ nữ
+您|nín|nâm|ngài, ông, bà (kính trọng)
+姓|xìng|tính|họ; mang họ
+# 16|2|Một ngày của tôi
+早上|zǎoshang|tảo thượng|buổi sáng sớm
+晚上|wǎnshang|vãn thượng|buổi tối
+起床|qǐchuáng|khởi sàng|thức dậy
+上班|shàngbān|thượng ban|đi làm
+小时|xiǎoshí|tiểu thời|tiếng (giờ đồng hồ)
+时间|shíjiān|thời gian|thời gian
+已经|yǐjīng|dĩ kinh|đã
+正在|zhèngzài|chính tại|đang
+着|zhe|trứ|đang (trợ từ trạng thái)
+休息|xiūxi|hưu tức|nghỉ ngơi
+每|měi|mỗi|mỗi
+# 17|2|Thể thao
+运动|yùndòng|vận động|thể thao, vận động
+跑步|pǎobù|bào bộ|chạy bộ
+游泳|yóuyǒng|du vịnh|bơi
+打篮球|dǎ lánqiú|đả lam cầu|chơi bóng rổ
+踢|tī|thích|đá
+跳舞|tiàowǔ|khiêu vũ|nhảy múa
+唱歌|chànggē|xướng ca|hát
+身体|shēntǐ|thân thể|cơ thể, sức khỏe
+一起|yìqǐ|nhất khởi|cùng nhau
+玩|wán|ngoạn|chơi
+# 18|2|Gọi món
+好吃|hǎochī|hảo ngật|ngon
+鸡蛋|jīdàn|kê đản|trứng gà
+羊肉|yángròu|dương nhục|thịt dê, cừu
+鱼|yú|ngư|cá
+牛奶|niúnǎi|ngưu nãi|sữa bò
+咖啡|kāfēi|già phê|cà phê
+西瓜|xīguā|tây qua|dưa hấu
+服务员|fúwùyuán|phục vụ viên|nhân viên phục vụ
+要|yào|yếu|muốn; cần; sẽ
+两|liǎng|lưỡng|hai (dùng với lượng từ)
+吧|ba|ba|nhé, đi (trợ từ)
+# 19|2|Giá cả
+卖|mài|mại|bán
+贵|guì|quý|đắt
+便宜|piányi|tiện nghi|rẻ
+百|bǎi|bách|trăm
+千|qiān|thiên|nghìn
+元|yuán|nguyên|đồng (đơn vị tiền)
+公斤|gōngjīn|công cân|ki-lô-gam
+件|jiàn|kiện|chiếc (áo), việc (lượng từ)
+张|zhāng|trương|tờ, tấm (lượng từ)
+新|xīn|tân|mới
+穿|chuān|xuyên|mặc (quần áo)
+# 20|2|Hỏi đường
+左边|zuǒbian|tả biên|bên trái
+右边|yòubian|hữu biên|bên phải
+旁边|pángbiān|bàng biên|bên cạnh
+外|wài|ngoại|ngoài
+离|lí|ly|cách
+远|yuǎn|viễn|xa
+近|jìn|cận|gần
+路|lù|lộ|đường
+走|zǒu|tẩu|đi bộ, đi
+到|dào|đáo|đến
+从|cóng|tòng|từ
+向|xiàng|hướng|về phía
+往|wǎng|vãng|về phía, hướng tới
+# 21|2|Du lịch
+旅游|lǚyóu|lữ du|du lịch
+机场|jīchǎng|cơ trường|sân bay
+票|piào|phiếu|vé
+公共汽车|gōnggòng qìchē|công cộng khí xa|xe buýt
+自行车|zìxíngchē|tự hành xa|xe đạp
+船|chuán|thuyền|thuyền, tàu thủy
+出|chū|xuất|ra
+进|jìn|tiến|vào
+门|mén|môn|cửa
+房间|fángjiān|phòng gian|phòng
+欢迎|huānyíng|hoan nghênh|chào mừng
+# 22|2|Ngoại hình, màu sắc
+高|gāo|cao|cao
+长|cháng|trường|dài
+眼睛|yǎnjing|nhãn tình|mắt
+颜色|yánsè|nhan sắc|màu sắc
+红|hóng|hồng|đỏ
+白|bái|bạch|trắng
+黑|hēi|hắc|đen
+笑|xiào|tiếu|cười
+快乐|kuàilè|khoái lạc|vui vẻ
+真|zhēn|chân|thật
+非常|fēicháng|phi thường|vô cùng
+最|zuì|tối|nhất
+# 23|2|Sức khỏe, thời tiết
+生病|shēngbìng|sinh bệnh|bị ốm
+药|yào|dược|thuốc
+累|lèi|lụy|mệt
+忙|máng|mang|bận
+晴|qíng|tình|nắng, quang đãng
+阴|yīn|âm|râm, nhiều mây
+雪|xuě|tuyết|tuyết
+觉得|juéde|giác đắc|cảm thấy
+也|yě|dã|cũng
+去年|qùnián|khứ niên|năm ngoái
+号|hào|hiệu|ngày (trong tháng); số
+# 24|2|Lớp học
+教室|jiàoshì|giáo thất|phòng học
+课|kè|khóa|bài học, tiết học
+考试|kǎoshì|khảo thí|thi
+题|tí|đề|đề, câu hỏi
+问|wèn|vấn|hỏi
+问题|wèntí|vấn đề|câu hỏi, vấn đề
+回答|huídá|hồi đáp|trả lời
+懂|dǒng|đổng|hiểu
+意思|yìsi|ý tứ|ý nghĩa
+错|cuò|thác|sai
+可以|kěyǐ|khả dĩ|có thể, được phép
+# 25|2|Công việc
+公司|gōngsī|công ty|công ty
+事情|shìqing|sự tình|sự việc
+告诉|gàosu|cáo tố|nói cho biết
+介绍|jièshào|giới thiệu|giới thiệu
+帮助|bāngzhù|bang trợ|giúp đỡ
+给|gěi|cấp|cho, đưa
+送|sòng|tống|tặng; đưa tiễn
+让|ràng|nhượng|để, bảo, khiến
+找|zhǎo|trảo|tìm
+知道|zhīdào|tri đạo|biết
+准备|zhǔnbèi|chuẩn bị|chuẩn bị
+# 26|2|Sinh nhật
+生日|shēngrì|sinh nhật|sinh nhật
+手表|shǒubiǎo|thủ biểu|đồng hồ đeo tay
+手机|shǒujī|thủ cơ|điện thoại di động
+报纸|bàozhǐ|báo chỉ|báo (giấy)
+它|tā|tha|nó (chỉ vật, con vật)
+大家|dàjiā|đại gia|mọi người
+快|kuài|khoái|nhanh
+慢|màn|mạn|chậm
+第一|dì-yī|đệ nhất|thứ nhất
+开始|kāishǐ|khai thủy|bắt đầu
+完|wán|hoàn|xong
+洗|xǐ|tẩy|rửa, giặt
+# 27|2|Lý do, mong muốn
+因为|yīnwèi|nhân vị|bởi vì
+所以|suǒyǐ|sở dĩ|cho nên
+但是|dànshì|đãn thị|nhưng
+可能|kěnéng|khả năng|có thể, có lẽ
+希望|xīwàng|hi vọng|hi vọng
+别|bié|biệt|đừng
+为|wèi|vị|vì, cho
+为什么|wèishénme|vị thập ma|tại sao
+# 28|2|So sánh, mức độ
+比|bǐ|tỉ|so với, hơn
+再|zài|tái|lại, nữa
+就|jiù|tựu|thì, liền, ngay
+还|hái|hoàn|còn, vẫn
+次|cì|thứ|lần
+得|de|đắc|(trợ từ bổ ngữ mức độ)
+一下|yíxià|nhất hạ|(làm) một chút, thử
+等|děng|đẳng|đợi, chờ
+对|duì|đối|đúng; với, đối với
+过|guo|quá|đã từng (đặt sau động từ)
+# 29|3|Mọi người xung quanh
+阿姨|āyí|a di|cô, dì
+叔叔|shūshu|thúc thúc|chú
+爷爷|yéye|gia gia|ông nội
+奶奶|nǎinai|nãi nãi|bà nội
+邻居|línjū|lân cư|hàng xóm
+客人|kèrén|khách nhân|khách
+别人|biérén|biệt nhân|người khác
+同事|tóngshì|đồng sự|đồng nghiệp
+经理|jīnglǐ|kinh lý|giám đốc, quản lý
+校长|xiàozhǎng|hiệu trưởng|hiệu trưởng
+司机|sījī|tư cơ|tài xế
+# 30|3|Cơ thể
+鼻子|bízi|tị tử|mũi
+耳朵|ěrduo|nhĩ đóa|tai
+脸|liǎn|kiểm|mặt
+脚|jiǎo|cước|bàn chân
+腿|tuǐ|thối|chân (cẳng chân)
+头发|tóufa|đầu phát|tóc
+口|kǒu|khẩu|miệng
+眼镜|yǎnjìng|nhãn kính|kính mắt
+矮|ǎi|ải|thấp, lùn
+胖|pàng|bàn|béo
+瘦|shòu|sấu|gầy
+# 31|3|Sức khỏe
+发烧|fāshāo|phát thiêu|sốt
+感冒|gǎnmào|cảm mạo|cảm cúm
+疼|téng|đông|đau
+检查|jiǎnchá|kiểm tra|kiểm tra
+健康|jiànkāng|kiện khang|khỏe mạnh
+锻炼|duànliàn|đoán luyện|rèn luyện
+舒服|shūfu|thư phục|dễ chịu, thoải mái
+饿|è|ngạ|đói
+饱|bǎo|bão|no
+渴|kě|khát|khát
+有点儿|yǒudiǎnr|hữu điểm nhi|hơi, có chút (không hài lòng)
+# 32|3|Quần áo
+衬衫|chènshān|sấn sam|áo sơ mi
+裙子|qúnzi|quần tử|váy
+裤子|kùzi|khố tử|quần
+帽子|màozi|mạo tử|mũ
+鞋|xié|hài|giày
+双|shuāng|song|đôi (lượng từ)
+条|tiáo|điều|chiếc, con (vật dài)
+换|huàn|hoán|đổi, thay
+旧|jiù|cựu|cũ
+蓝|lán|lam|xanh lam
+绿|lǜ|lục|xanh lục
+黄|huáng|hoàng|vàng
+# 33|3|Đồ ăn, thức uống
+菜单|càidān|thái đơn|thực đơn
+蛋糕|dàngāo|đản cao|bánh ga-tô
+面包|miànbāo|miến bao|bánh mì
+面条|miàntiáo|miến điều|mì sợi
+啤酒|píjiǔ|bì tửu|bia
+果汁|guǒzhī|quả trấp|nước ép
+葡萄|pútao|bồ đào|nho
+香蕉|xiāngjiāo|hương tiêu|chuối
+糖|táng|đường|đường, kẹo
+甜|tián|điềm|ngọt
+种|zhǒng|chủng|loại
+# 34|3|Nhà bếp, phòng tắm
+厨房|chúfáng|trù phòng|nhà bếp
+冰箱|bīngxiāng|băng tương|tủ lạnh
+筷子|kuàizi|khoái tử|đũa
+碗|wǎn|oản|bát
+盘子|pánzi|bàn tử|đĩa
+新鲜|xīnxiān|tân tiên|tươi
+洗手间|xǐshǒujiān|tẩy thủ gian|nhà vệ sinh
+洗澡|xǐzǎo|tẩy táo|tắm
+刷|shuā|loát|chải, đánh (răng)
+灯|dēng|đăng|đèn
+空调|kōngtiáo|không điều|điều hòa
+把|bǎ|bả|(đưa tân ngữ lên trước động từ)
+# 35|3|Việc nhà
+楼|lóu|lâu|tòa nhà, tầng
+层|céng|tầng|tầng
+电梯|diàntī|điện thê|thang máy
+搬|bān|ban|chuyển, dọn
+安静|ānjìng|an tĩnh|yên tĩnh
+干净|gānjìng|can tịnh|sạch sẽ
+打扫|dǎsǎo|đả tảo|quét dọn
+放|fàng|phóng|đặt, để
+拿|ná|nã|cầm, lấy
+关|guān|quan|đóng, tắt
+# 36|3|Thành phố
+城市|chéngshì|thành thị|thành phố
+街道|jiēdào|nhai đạo|đường phố
+附近|fùjìn|phụ cận|gần đây
+银行|yínháng|ngân hàng|ngân hàng
+超市|chāoshì|siêu thị|siêu thị
+宾馆|bīnguǎn|tân quán|khách sạn
+图书馆|túshūguǎn|đồ thư quán|thư viện
+公园|gōngyuán|công viên|công viên
+地方|dìfang|địa phương|nơi, chỗ
+地铁|dìtiě|địa thiết|tàu điện ngầm
+地图|dìtú|địa đồ|bản đồ
+# 37|3|Phương hướng
+东|dōng|đông|phía đông
+西|xī|tây|phía tây
+南|nán|nam|phía nam
+北方|běifāng|bắc phương|miền bắc
+中间|zhōngjiān|trung gian|ở giữa
+骑|qí|kỵ|cưỡi, đi (xe đạp)
+辆|liàng|lượng|chiếc (lượng từ xe)
+站|zhàn|trạm|đứng; bến, trạm
+经过|jīngguò|kinh quá|đi qua
+离开|líkāi|ly khai|rời đi
+# 38|3|Đi nước ngoài
+行李箱|xínglixiāng|hành lý tương|vali
+护照|hùzhào|hộ chiếu|hộ chiếu
+照相机|zhàoxiàngjī|chiếu tướng cơ|máy ảnh
+照片|zhàopiàn|chiếu phiến|ảnh
+带|dài|đới|mang theo
+伞|sǎn|tản|ô, dù
+世界|shìjiè|thế giới|thế giới
+国家|guójiā|quốc gia|đất nước
+有名|yǒumíng|hữu danh|nổi tiếng
+文化|wénhuà|văn hóa|văn hóa
+历史|lìshǐ|lịch sử|lịch sử
+# 39|3|Bốn mùa
+春|chūn|xuân|mùa xuân
+夏|xià|hạ|mùa hạ
+秋|qiū|thu|mùa thu
+冬|dōng|đông|mùa đông
+季节|jìjié|quý tiết|mùa
+刮|guā|quát|thổi (gió); cạo
+云|yún|vân|mây
+太阳|tàiyáng|thái dương|mặt trời
+月亮|yuèliang|nguyệt lượng|mặt trăng
+河|hé|hà|sông
+# 40|3|Thiên nhiên
+草|cǎo|thảo|cỏ
+树|shù|thụ|cây
+花|huā|hoa|hoa; tiêu (tiền)
+花园|huāyuán|hoa viên|vườn hoa
+鸟|niǎo|điểu|chim
+马|mǎ|mã|ngựa
+熊猫|xióngmāo|hùng miêu|gấu trúc
+动物|dòngwù|động vật|động vật
+爬山|páshān|ba sơn|leo núi
+环境|huánjìng|hoàn cảnh|môi trường
+# 41|3|Thời gian
+半|bàn|bán|một nửa, rưỡi
+刻|kè|khắc|15 phút
+刚才|gāngcái|cương tài|vừa nãy
+马上|mǎshàng|mã thượng|ngay lập tức
+以前|yǐqián|dĩ tiền|trước đây
+以后|yǐhòu|dĩ hậu|sau này
+最近|zuìjìn|tối cận|gần đây
+先|xiān|tiên|trước (tiên)
+周末|zhōumò|chu mạt|cuối tuần
+过去|guòqù|quá khứ|đi qua; quá khứ
+久|jiǔ|cửu|lâu
+一会儿|yíhuìr|nhất hội nhi|một lát
+# 42|3|Học tập
+年级|niánjí|niên cấp|lớp (khối)
+班|bān|ban|lớp
+数学|shùxué|số học|toán
+体育|tǐyù|thể dục|thể dục, thể thao
+作业|zuòyè|tác nghiệp|bài tập về nhà
+复习|fùxí|phục tập|ôn tập
+练习|liànxí|luyện tập|luyện tập
+成绩|chéngjì|thành tích|thành tích, điểm số
+黑板|hēibǎn|hắc bản|bảng đen
+铅笔|qiānbǐ|duyên bút|bút chì
+# 43|3|Học ngôn ngữ
+词语|cíyǔ|từ ngữ|từ ngữ
+句子|jùzi|cú tử|câu
+字典|zìdiǎn|tự điển|từ điển
+普通话|pǔtōnghuà|phổ thông thoại|tiếng phổ thông
+讲|jiǎng|giảng|nói, giảng
+教|jiāo|giáo|dạy
+简单|jiǎndān|giản đơn|đơn giản
+难|nán|nan|khó
+容易|róngyì|dung dị|dễ
+清楚|qīngchu|thanh sở|rõ ràng
+明白|míngbai|minh bạch|hiểu, rõ
+水平|shuǐpíng|thủy bình|trình độ
+提高|tígāo|đề cao|nâng cao
+# 44|3|Sở thích, giải trí
+爱好|àihào|ái hảo|sở thích
+兴趣|xìngqù|hứng thú|hứng thú
+音乐|yīnyuè|âm nhạc|âm nhạc
+游戏|yóuxì|du hí|trò chơi
+节目|jiémù|tiết mục|chương trình
+表演|biǎoyǎn|biểu diễn|biểu diễn
+画|huà|họa|vẽ; bức tranh
+比赛|bǐsài|tỉ tái|thi đấu
+参加|cānjiā|tham gia|tham gia
+上网|shàngwǎng|thượng võng|lên mạng
+电子|diànzǐ|điện tử|điện tử
+新闻|xīnwén|tân văn|tin tức
+# 45|3|Tính cách, cảm xúc
+聪明|cōngming|thông minh|thông minh
+可爱|kě'ài|khả ái|đáng yêu
+热情|rèqíng|nhiệt tình|nhiệt tình
+认真|rènzhēn|nhận chân|chăm chỉ, nghiêm túc
+努力|nǔlì|nỗ lực|cố gắng
+生气|shēngqì|sinh khí|tức giận
+难过|nánguò|nan quá|buồn
+害怕|hàipà|hại phạ|sợ
+担心|dānxīn|đảm tâm|lo lắng
+着急|zháojí|trước cấp|sốt ruột
+哭|kū|khốc|khóc
+# 46|3|Thái độ
+满意|mǎnyì|mãn ý|hài lòng
+放心|fàngxīn|phóng tâm|yên tâm
+关心|guānxīn|quan tâm|quan tâm
+小心|xiǎoxīn|tiểu tâm|cẩn thận
+奇怪|qíguài|kỳ quái|kỳ lạ
+相信|xiāngxìn|tương tín|tin tưởng
+同意|tóngyì|đồng ý|đồng ý
+愿意|yuànyì|nguyện ý|bằng lòng, muốn
+敢|gǎn|cảm|dám
+习惯|xíguàn|tập quán|thói quen; quen
+# 47|3|Sự kiện
+节日|jiérì|tiết nhật|ngày lễ
+礼物|lǐwù|lễ vật|quà
+祝|zhù|chúc|chúc
+结婚|jiéhūn|kết hôn|kết hôn
+会议|huìyì|hội nghị|cuộc họp
+举行|jǔxíng|cử hành|tổ chức
+结束|jiéshù|kết thúc|kết thúc
+迟到|chídào|trì đáo|đến muộn
+见面|jiànmiàn|kiến diện|gặp mặt
+遇到|yùdào|ngộ đáo|gặp phải
+# 48|3|Giải quyết vấn đề
+办法|bànfǎ|biện pháp|cách, biện pháp
+解决|jiějué|giải quyết|giải quyết
+完成|wánchéng|hoàn thành|hoàn thành
+决定|juédìng|quyết định|quyết định
+选择|xuǎnzé|tuyển trạch|lựa chọn
+需要|xūyào|nhu yếu|cần
+要求|yāoqiú|yêu cầu|yêu cầu
+必须|bìxū|tất tu|phải, bắt buộc
+应该|yīnggāi|ưng cai|nên
+打算|dǎsuan|đả toán|dự định
+办公室|bàngōngshì|biện công thất|văn phòng
+# 49|3|Mức độ, tần suất
+经常|jīngcháng|kinh thường|thường xuyên
+总是|zǒngshì|tổng thị|luôn luôn
+一直|yìzhí|nhất trực|luôn, suốt
+一般|yìbān|nhất ban|thông thường
+一定|yídìng|nhất định|nhất định
+特别|tèbié|đặc biệt|đặc biệt
+极|jí|cực|cực kỳ
+多么|duōme|đa ma|biết bao
+比较|bǐjiào|tỉ giảo|tương đối
+更|gèng|cánh|càng, hơn
+越|yuè|việt|càng
+几乎|jīhū|cơ hồ|hầu như
+# 50|3|Liên từ
+虽然|suīrán|tuy nhiên|tuy, mặc dù
+而且|érqiě|nhi thả|hơn nữa, mà còn
+如果|rúguǒ|như quả|nếu
+或者|huòzhě|hoặc giả|hoặc (câu kể)
+还是|háishi|hoàn thị|hay là (câu hỏi); vẫn
+除了|chúle|trừ liễu|ngoài… ra
+然后|ránhòu|nhiên hậu|sau đó
+其实|qíshí|kỳ thực|thực ra
+当然|dāngrán|đương nhiên|đương nhiên
+只|zhǐ|chỉ|chỉ
+才|cái|tài|mới
+又|yòu|hựu|lại
+# 51|3|Giới từ, cấu trúc
+被|bèi|bị|bị
+跟|gēn|cân|với, cùng
+关于|guānyú|quan ư|về (chủ đề)
+为了|wèile|vị liễu|để, vì
+根据|gēnjù|căn cứ|căn cứ theo
+使|shǐ|sử|khiến, làm cho
+地|de|địa|(trợ từ trạng ngữ)
+像|xiàng|tượng|giống
+一样|yíyàng|nhất dạng|giống nhau
+相同|xiāngtóng|tương đồng|giống nhau, tương đồng
+# 52|3|Suy nghĩ, nhận thức
+发现|fāxiàn|phát hiện|phát hiện
+出现|chūxiàn|xuất hiện|xuất hiện
+表示|biǎoshì|biểu thị|bày tỏ, biểu thị
+记得|jìde|ký đắc|nhớ
+忘记|wàngjì|vong ký|quên
+了解|liǎojiě|liễu giải|hiểu rõ, tìm hiểu
+认为|rènwéi|nhận vi|cho rằng
+以为|yǐwéi|dĩ vi|tưởng rằng
+关系|guānxi|quan hệ|quan hệ
+其他|qítā|kỳ tha|khác
+# 53|3|Giúp đỡ, ảnh hưởng
+借|jiè|tá|mượn, cho mượn
+接|jiē|tiếp|đón; nhận
+用|yòng|dụng|dùng
+照顾|zhàogù|chiếu cố|chăm sóc
+帮忙|bāngmáng|bang mang|giúp đỡ
+信|xìn|tín|thư; tin
+影响|yǐngxiǎng|ảnh hưởng|ảnh hưởng
+作用|zuòyòng|tác dụng|tác dụng
+变化|biànhuà|biến hóa|thay đổi
+机会|jīhuì|cơ hội|cơ hội
+# 54|3|Lượng từ, đo lường
+位|wèi|vị|vị (lượng từ người, lịch sự)
+段|duàn|đoạn|đoạn
+角|jiǎo|giác|hào (1/10 tệ); góc
+分|fēn|phân|xu; phút; điểm
+米|mǐ|mễ|mét; gạo
+万|wàn|vạn|vạn (10.000)
+一共|yígòng|nhất cộng|tổng cộng
+包|bāo|bao|túi; gói
+低|dī|đê|thấp
+短|duǎn|đoản|ngắn
+差|chà|sai|kém, thiếu
+# 55|3|Câu chuyện
+故事|gùshi|cố sự|câu chuyện
+声音|shēngyīn|thanh âm|âm thanh, giọng
+突然|tūrán|đột nhiên|đột nhiên
+终于|zhōngyú|chung ư|cuối cùng
+坏|huài|hoại|hỏng, xấu
+老|lǎo|lão|già, cũ
+年轻|niánqīng|niên khinh|trẻ
+重要|zhòngyào|trọng yếu|quan trọng
+主要|zhǔyào|chủ yếu|chủ yếu
+注意|zhùyì|chú ý|chú ý
+自己|zìjǐ|tự kỷ|tự mình, bản thân
+方便|fāngbiàn|phương tiện|tiện lợi
+啊|a|a|à, nhé (trợ từ cảm thán)
+一边|yìbiān|nhất biên|vừa… vừa…

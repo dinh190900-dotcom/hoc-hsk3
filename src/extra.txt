@@ -1,0 +1,136 @@
+# Từ ngoài danh sách HSK dùng trong Thư viện: từ|Hán Việt|nghĩa. "từ/pinyin" để phân biệt cách đọc.
+只/zhī|chích|con, chiếc (lượng từ cho con vật)
+小猫|tiểu miêu|mèo con
+咪咪|—|Mimi (tên con mèo)
+飞|phi|bay
+下面|hạ diện|phía dưới
+喵|miêu|meo (tiếng mèo kêu)
+这儿|giá nhi|ở đây
+小明|Tiểu Minh|Tiểu Minh (tên người)
+今年|kim niên|năm nay
+杯|bôi|cốc, ly (lượng từ)
+说|thuyết|nói
+你们|nhĩ môn|các bạn
+打|đả|đánh; chơi (bóng)
+篮球|lam cầu|bóng rổ
+晚安|vãn an|chúc ngủ ngon
+农民|nông dân|nông dân
+天|thiên|ngày; trời
+田|điền|ruộng
+棵|khỏa|cây (lượng từ cho cây)
+兔子|thố tử|con thỏ
+跑|bào|chạy
+撞|chàng|đâm, va
+死|tử|chết
+肉|nhục|thịt
+等|đẳng|đợi, chờ
+运气|vận khí|vận may
+乌鸦|ô nha|con quạ
+瓶子|bình tử|cái bình, cái chai
+办|biện|làm, xử lý
+石头|thạch đầu|hòn đá
+慢慢|mạn mạn|từ từ, chầm chậm
+乌龟|ô quy|con rùa
+睡|thụy|ngủ
+往|vãng|về phía
+前|tiền|phía trước
+起来|khởi lai|dậy, đứng lên
+一点儿|nhất điểm nhi|một chút
+停|đình|dừng
+下来|hạ lai|xuống
+苗|miêu|cây mạ, mầm
+这么|giá ma|như thế này
+拔|bạt|nhổ, kéo lên
+帮|bang|giúp
+壶|hồ|bình, ấm
+酒|tửu|rượu
+蛇|xà|con rắn
+另|lánh|khác
+起|khởi|lên, dậy
+贝贝|Bối Bối|Bối Bối (tên gấu trúc)
+们|môn|(hậu tố số nhiều chỉ người)
+猴子|hầu tử|con khỉ
+老虎|lão hổ|con hổ
+尾巴|vĩ ba|cái đuôi
+一闪一闪|nhất thiểm nhất thiểm|lấp la lấp lánh
+亮晶晶|lượng tinh tinh|sáng long lanh
+满|mãn|đầy
+星星|tinh tinh|ngôi sao
+挂|quải|treo
+光明|quang minh|ánh sáng
+好像|hảo tượng|giống như
+许多|hứa đa|rất nhiều
+呀|nha|à, nhé (trợ từ)
+敬|kính|kính (chào)
+礼|lễ|lễ, cái chào
+握|ác|nắm
+手|thủ|tay
+新年|tân niên|năm mới
+祝贺|chúc hạ|chúc mừng
+幸福|hạnh phúc|hạnh phúc
+乖乖|quai quai|ngoan ngoãn
+门儿|môn nhi|cửa
+开开|khai khai|mở ra
+点儿|điểm nhi|một chút
+进来|tiến lai|đi vào
+回来|hồi lai|trở về
+山|sơn|núi
+松鼠|tùng thử|con sóc
+数|số|đếm
+老鼠|lão thử|con chuột
+灯台|đăng đài|chân đèn
+偷|thâu|ăn trộm, ăn vụng
+油|du|dầu
+叽里咕噜|—|lăn lông lốc (từ tượng thanh)
+滚|cổn|lăn
+# Chữ lẻ trong thơ Đường
+床|sàng|giường
+明|minh|sáng
+光|quang|ánh sáng
+疑|nghi|ngờ, tưởng là
+霜|sương|sương giá
+举|cử|ngẩng, giơ lên
+头|đầu|đầu
+望|vọng|nhìn ra xa, ngắm
+思|tư|nhớ, nghĩ về
+故|cố|cũ, xưa
+乡|hương|quê
+故乡|cố hương|quê nhà
+眠|miên|ngủ
+觉|giác|biết, cảm thấy (đọc là jué)
+晓|hiểu|sáng sớm, rạng đông
+处|xứ|nơi, chỗ
+闻|văn|nghe thấy
+啼|đề|(chim) kêu, hót
+夜|dạ|đêm
+风|phong|gió
+雨|vũ|mưa
+声|thanh|tiếng, âm thanh
+落|lạc|rơi, rụng
+知|tri|biết
+鹅|nga|con ngỗng
+曲|khúc|cong (cổ cong)
+项|hạng|cổ, gáy
+歌|ca|hát
+毛|mao|lông
+浮|phù|nổi
+掌|chưởng|bàn chân (ngỗng)
+拨|bát|gạt, khua (nước)
+清|thanh|trong
+波|ba|sóng
+锄|sừ|cuốc (đất)
+禾|hòa|lúa, cây mạ
+当|đương|đúng lúc
+午|ngọ|giữa trưa
+汗|hãn|mồ hôi
+滴|trích|nhỏ giọt
+土|thổ|đất
+盘|bàn|đĩa, mâm
+中|trung|trong, giữa
+餐|xan|bữa ăn, cơm
+粒|lạp|hạt
+皆|giai|đều
+辛|tân|cay đắng, vất vả
+苦|khổ|khổ, đắng
+醒|tỉnh|tỉnh dậy, thức giấc
+贵姓|quý tính|họ (hỏi lịch sự: 您贵姓？)

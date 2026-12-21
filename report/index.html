@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Báo cáo kiểm thử HSK3</title>
+<meta name="claude:search" content="Báo cáo kết quả đánh giá và kiểm thử trang web tự học tiếng Trung HSK3 cho người Việt: benchmark tự động, ba agent đánh giá độc lập và một agent giám khảo chấm chéo, danh sách lỗi đã sửa và việc còn lại. Trang báo cáo một cột, dải đỏ ở đầu, các thanh điểm và bảng trạng thái lỗi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#18181b;--mute:#5d5d66;--line:#e3e3e8;--red:#d62828;--soft:#fdecea;--ok:#1b7f3b;--oks:#e5f5ea;--gold:#b07800;--golds:#fff4d6;--card:#f6f6f8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121316;--ink:#f2f2f4;--mute:#a6a6b0;--line:#33343c;--red:#ff5a4e;--soft:#3a1715;--ok:#5fd38a;--oks:#15301f;--gold:#ffc94a;--golds:#3a2e10;--card:#1c1d22}}
+:root[data-theme=dark]{--bg:#121316;--ink:#f2f2f4;--mute:#a6a6b0;--line:#33343c;--red:#ff5a4e;--soft:#3a1715;--ok:#5fd38a;--oks:#15301f;--gold:#ffc94a;--golds:#3a2e10;--card:#1c1d22;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:hidden}
+header{background:#d62828;color:#fff;padding:40px 20px 34px}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header .w{padding:0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 12px}
+h2{font-size:26px;line-height:1.2;margin:40px 0 12px}
+h3{margin:0 0 6px;font-size:19px}
+.lead{font-size:19px;max-width:760px;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:24px}
+.kpis div{background:rgba(255,255,255,.14);border-radius:16px;padding:14px 16px}
+.kpis b{display:block;font-size:34px;line-height:1.1}
+.bars{display:grid;gap:10px;margin:8px 0}
+.bar{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 44px;gap:12px;align-items:center}
+.bar i{display:block;height:14px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i s{display:block;height:100%;background:var(--red);text-decoration:none}
+.bar span:last-child{font-weight:800;text-align:right}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.card p{margin:4px 0 0}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.tag{display:inline-block;padding:1px 10px;border-radius:99px;font-size:14px;font-weight:600;white-space:nowrap}
+.ok{background:var(--oks);color:var(--ok)}.part{background:var(--golds);color:var(--gold)}.no{background:var(--soft);color:var(--red)}
+ul{padding-left:22px}li{margin:4px 0}
+.mute{color:var(--mute)}
+.scroll{overflow-x:auto}
+footer{margin:48px 0 60px;color:var(--mute);font-size:15px}
+a{color:var(--red)}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Trang học HSK3 đã ổn định và hợp với người mới</h1>
+  <p class="lead">Sau 3 vòng đánh giá bằng agent và một bộ benchmark tự động: vòng 3, giám khảo đối chiếu lại 74 lỗi cũ (56 đã sửa, 11 sửa một phần, 7 còn; sau đó 7 lỗi này cũng đã được sửa) và tìm thêm 9 lỗi mới; 7 trong 9 lỗi mới đã sửa ngay. Mọi bài kiểm thử hiện qua hết, không có lỗi.</p>
+  <div class="kpis">
+    <div><b>100/100</b>Benchmark, cả 32 mục đạt 100% (vòng 1: 98)</div>
+    <div><b>65</b>lỗi được 3 agent tìm ra</div>
+    <div><b>0</b>báo cáo sai (giám khảo xác nhận)</div>
+    <div><b>609</b>từ vựng (thêm 14 từ thiết yếu)</div>
+  </div>
+</div></header>
+
+<main class="w">
+<h2>Quy trình đánh giá</h2>
+<div class="steps">
+  <div class="card"><h3>1. Benchmark tự động</h3><p>32 phép kiểm tra trong 3 nhóm: Ổn định, Nội dung, Phù hợp người mới. Chạy trên iPad, iPhone (chế độ tối), mất mạng, dữ liệu hỏng, 400 lần bấm ngẫu nhiên.</p></div>
+  <div class="card"><h3>2. Ba agent độc lập</h3><p>Kỹ sư kiểm thử (tìm cách làm hỏng), người Việt chưa biết tiếng Trung (đi hết ngày 1 đến tuần 1), giáo viên tiếng Trung (soát pinyin, nghĩa, ngữ pháp).</p></div>
+  <div class="card"><h3>3. Sửa lỗi</h3><p>Sửa toàn bộ lỗi nghiêm trọng và hầu hết lỗi vừa, thêm kiểm thử cho từng lỗi đồng bộ.</p></div>
+  <div class="card"><h3>4. Giám khảo chấm chéo</h3><p>Agent thứ tư kiểm tra lại từng lỗi trên bản đã sửa, chấm các agent kia và chính bộ benchmark, rồi tìm lỗi mới.</p></div>
+</div>
+
+<h2>Điểm của giám khảo vòng 3 (trên 10, trong ngoặc là vòng 2)</h2>
+<div class="bars">
+  <div class="bar"><span>Ổn định</span><i><s style="width:80%"></s></i><span>8 (8.5)</span></div>
+  <div class="bar"><span>Luyện viết</span><i><s style="width:85%"></s></i><span>8.5 (8.5)</span></div>
+  <div class="bar"><span>Hiệu năng</span><i><s style="width:80%"></s></i><span>8 (8)</span></div>
+  <div class="bar"><span>Nội dung</span><i><s style="width:85%"></s></i><span>8.5 (8)</span></div>
+  <div class="bar"><span>Sổ tay</span><i><s style="width:85%"></s></i><span>8.5 (8)</span></div>
+  <div class="bar"><span>An toàn dữ liệu</span><i><s style="width:80%"></s></i><span>8 (7.5)</span></div>
+  <div class="bar"><span>Thư viện, bài hát</span><i><s style="width:80%"></s></i><span>8 (7.5)</span></div>
+  <div class="bar"><span>iPad / iOS</span><i><s style="width:65%"></s></i><span>6.5 (7)</span></div>
+  <div class="bar"><span>Hợp người mới</span><i><s style="width:80%"></s></i><span>8 (7)</span></div>
+</div>
+<p class="mute">Giám khảo chấm trước khi sửa 9 lỗi mới bên dưới. iPad/iOS giảm vì trang chưa mở được khi mất mạng từ Màn hình chính; hiện đã sửa phần treo khi mạng chậm.</p>
+
+<h2>Lỗi quan trọng đã sửa</h2>
+<div class="scroll"><table>
+<thead><tr><th>Lỗi</th><th>Ai tìm ra</th><th>Trạng thái</th></tr></thead>
+<tbody>
+<tr><td>iPad chạy iOS cũ hơn 17.5: thanh trên, nút và thanh dưới mất màu, chữ trắng không đọc được</td><td>Kiểm thử</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Bộ nhớ đầy thì tiến độ mới mất mà không báo</td><td>Kiểm thử</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Xoay iPad làm nét viết nhảy sang ô khác; tì lòng bàn tay vẽ ra nét lạ</td><td>Kiểm thử</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>"Xóa toàn bộ tiến độ" bị thiết bị khác khôi phục lại; câu ví dụ bị ghi đè khi sửa trên 2 máy</td><td>Kiểm thử</td><td><span class="tag ok">Đã sửa, có kiểm thử</span></td></tr>
+<tr><td>Ôn từ làm từ rơi khỏi ngày học trong Sổ tay</td><td>Kiểm thử</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>一个 hiện "yì ge" (đúng: yí ge) ở 18 chỗ; 种, 长, 数, 地 đọc sai theo ngữ cảnh; thanh nhẹ, âm 儿 sai</td><td>Giáo viên</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Hán Việt 面包 "diện" (đúng: miến); giải thích 也 sai; 悯农 dịch sai</td><td>Giáo viên</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Từ dùng trước khi được dạy (很, 这, 在, 把…), thiếu 说, 哪儿, 越南, 你们…</td><td>Giáo viên</td><td><span class="tag part">Phần lớn đã sửa</span></td></tr>
+<tr><td>Đang gõ ghi chú trong Sổ tay thì mất chữ</td><td>Người mới</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Chữ Hán trong lời giải thích ngữ pháp không có pinyin</td><td>Người mới</td><td><span class="tag ok">Đã sửa, chạm để nghe</span></td></tr>
+<tr><td>Ngày 1 quá tải (16 chữ phải viết, Bài 0 rất dài)</td><td>Người mới</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Đáp án nhiễu dùng từ chưa học; luyện nghe mở quá sớm</td><td>Người mới</td><td><span class="tag ok">Đã sửa</span></td></tr>
+<tr><td>Pinyin trong giải thích sai biến điệu; giai điệu 两只老虎 sai câu cuối</td><td>Giám khảo</td><td><span class="tag ok">Đã sửa</span></td></tr>
+</tbody></table></div>
+
+<h2>Tính năng mới trong phiên này</h2>
+<ul>
+  <li><b>Hát theo:</b> trang tự chơi giai điệu, từng chữ sáng lên đúng lúc hát. Có tốc độ chậm, đọc mẫu từng câu, lặp lại, mở YouTube và lưu link video bạn thích. Video không phát được ngay trong trang, vì trang này chặn nhúng nội dung từ trang khác; trên iPad hãy mở YouTube bằng Split View cạnh lời bài hát.</li>
+  <li><b>Lỗi người Việt hay mắc:</b> cặp Sai/Đúng cho bài 1–28, ví dụ 我很好 chứ không phải 我是好.</li>
+  <li><b>Chia bài theo ngày:</b> với nhịp 3 ngày một bài, trang Hôm nay giao Từ mới + Ngữ pháp, rồi Luyện tập + Viết, rồi Nói, kèm số phút ước tính.</li>
+  <li><b>Luyện viết:</b> máy chấm nét trước, trang ô li sau; 6 chữ chính bắt buộc, còn lại không bắt buộc.</li>
+  <li><b>Bước Nói:</b> chấp nhận chữ đồng âm mà bàn phím đọc chính tả chọn nhầm (你 → 尼).</li>
+  <li><b>Thêm từ riêng:</b> tự điền nếu từ đã có trong giáo trình; gõ pinyin kiểu số "xi1hong2shi4" tự đổi thành xī hóng shì.</li>
+</ul>
+
+<h2>Hình ảnh gợi nhớ cho từng từ</h2>
+<ul>
+  <li><span class="tag ok">Xong</span> Không còn emoji. Một agent vẽ riêng 375 hình minh họa SVG theo cùng một phong cách (nền kem, nét đậm, nhân vật đơn giản), mỗi hình dưới 4 KB, được kiểm tra tự động và xem lại trên bảng ảnh. Hình hiện ở bài học, thẻ ôn, đề thi thử và sổ từ. Cả 375 hình gộp trong một file, nặng khoảng 57 KB khi nén.</li>
+  <li><span class="tag ok">Xong</span> 133 từ cụ thể có ảnh chụp thật (Wikimedia Commons). Dưới mỗi ảnh có tên tác giả, dẫn tới ảnh gốc, và giấy phép, dẫn tới điều khoản. Trang mới <b>Cài đặt → danh sách nguồn ảnh</b> liệt kê đủ 133 ảnh. Đã xóa 31 ảnh bị loại.</li>
+  <li><span class="tag part">Lưu ý</span> 101 hư từ (的, 了, 很, 就…) cố ý không có hình. Với vài từ trừu tượng (时候, 一般, 根据, 可能, 相信…), hình chỉ mang tính gợi ý.</li>
+</ul>
+
+<h2>Mới trong vòng 5</h2>
+<div class="steps">
+  <div class="card"><h3>Chấm thanh điệu</h3><p>Nút <b>Tự nói</b> có ở mỗi từ, bảng từ và Bài 0. Ứng dụng ghi âm, đo cao độ giọng bạn và vẽ đường cong cạnh dáng thanh chuẩn, đã tính biến điệu 3-3. Sau đó chấm từng âm tiết và báo cụ thể, ví dụ “nghe giống thanh 1”. Thử với giọng tổng hợp: thanh đúng được 94 điểm, thanh sai dưới 50.</p></div>
+  <div class="card"><h3>Thi thử HSK1–3 đúng format</h3><p>HSK1 có 40 câu trong 40 phút, HSK2 có 60 câu trong 55 phút, HSK3 có 80 câu trong 90 phút. Đề có nghe, đọc và viết với đủ các dạng câu thật: đúng/sai theo hình, chọn hình, ghép câu hỏi–trả lời, điền từ, sắp xếp câu, viết chữ. Có bấm giờ, nghe hai lần, đổi giọng nam/nữ và điểm đỗ như kỳ thi thật. Xong bài, bạn có thể thêm các từ làm sai vào ôn tập. Mọi câu đều chỉ dùng từ trong cấp đó.</p></div>
+  <div class="card"><h3>Dùng khi mất mạng</h3><p>Có service worker, manifest và biểu tượng 学 cho Màn hình chính iPad. Bản chạy ngoài Claude lưu sẵn toàn bộ 152 file, nên tắt mạng vẫn học được. Bên trong Claude phần này tự tắt.</p></div>
+  <div class="card"><h3>Sao lưu bằng file</h3><p>Trong Cài đặt có hai nút: <b>Tải file sao lưu</b> (trên iPad chọn “Lưu vào Tệp”) và <b>Khôi phục từ file</b>. Khi khôi phục, ứng dụng gộp file với tiến độ hiện có và từ chối file hỏng. Cách sao chép văn bản cũ vẫn còn.</p></div>
+</div>
+
+<h2>Giám khảo vòng 3: lỗi mới và cách xử lý</h2>
+<ul>
+  <li><span class="tag ok">Đã sửa</span> Lớn: thư viện viết chữ tải từ CDN chặn cả trang, mạng chậm là kẹt ở "Đang mở giáo trình…". Nay thư viện nằm sẵn trong trang, phông chữ tải không chặn hiển thị.</li>
+  <li><span class="tag part">Còn</span> Lớn (iPad): mở từ Màn hình chính khi hoàn toàn mất mạng vẫn chưa được, vì trang chạy trong Claude nên không thể cài service worker. Lỗi "Failed to load character data" khi mất mạng giữa chừng đã được chặn.</li>
+  <li><span class="tag ok">Đã sửa</span> Vừa: 349 từ dùng chung ảnh, ảnh của hư từ gây nhầm. Đã bỏ ảnh của 101 hư từ, 饿 đổi sang hình đĩa ăn.</li>
+  <li><span class="tag ok">Đã sửa</span> Vừa: thiếu "Lỗi hay mắc" ở bài 19, 21, 23, 26, 29, 37. Đã thêm, nay đủ 55/55 bài; sửa 3 câu "sai" còn lưng chừng ở bài 8, 9, 11.</li>
+  <li><span class="tag ok">Đã sửa</span> Nhỏ: ảnh thật chưa vào bản dựng; ảnh nhỏ thiếu file hiện ảnh vỡ; cột trong danh sách từ bị lệch khi có ảnh.</li>
+  <li><span class="tag ok">Đã sửa</span> Nhỏ: số phút từ bản cũ chưa chia theo máy bị tính thiếu khi gộp (20 + 15 ra 20); nay ra 35.</li>
+  <li><span class="tag ok">Đã sửa</span> Nhỏ: thông báo "Xong phần học hôm nay" hiện cả khi đã sang trang khác; mở thẳng Luyện nghe khi còn khóa; tìm từ chậm khi gõ (nay chờ 0,18 giây sau phím cuối).</li>
+</ul>
+<p><b>Sau vòng 3, đã sửa nốt 7 lỗi cũ:</b></p>
+<ul>
+<li>Bảng trượt từ dưới lên dùng chiều cao theo màn hình thật (88dvh) và tự cuộn ô đang gõ lên trên bàn phím iPad.</li>
+<li>Giọng đọc: chờ 80 ms sau khi dừng câu trước rồi mới đọc câu mới, và "mở khóa" giọng đọc ở lần chạm đầu tiên (iOS chỉ cho phát tiếng sau một lần chạm).</li>
+<li>Dữ liệu lớn (CPU chậm 4×, 609 từ đến hạn, 400 ngày lịch sử): mở Sổ từ từ 585 ms còn khoảng 30 ms, chấm một thẻ từ 72 ms còn khoảng 8 ms. Danh sách hiện 60 dòng đầu ngay, phần còn lại nạp dần; mỗi lần chấm chỉ ghi bộ nhớ một lần.</li>
+<li>Thẻ đỏ ở trang Hôm nay: màn hình dọc xếp một cột, màn hình ngang chia đều khoảng cách, không còn mảng trống.</li>
+<li>Nút "Ôn thêm 20 từ" đổi thành "Ôn thêm từ yếu (không bắt buộc)" và chỉ hiện khi đã ôn hết từ đến hạn.</li>
+<li>Dấu phẩy trong lời bài hát dính vào chữ đứng trước, có khoảng cách với chữ sau.</li>
+<li>Thanh 4: bỏ câu "gần dấu huyền", giải thích rằng thanh 4 bắt đầu từ rất cao rồi rơi xuống, khác dấu huyền.</li>
+</ul>
+<p class="mute">Sau khi sửa: kiểm tra giao diện và đồng bộ không có lỗi, benchmark 100/100. Các điểm số ở trên là điểm giám khảo chấm trước khi sửa 7 lỗi này.</p>
+
+<h2>Review trước khi công khai (vòng 4)</h2>
+<p>Tôi tự rà lại toàn bộ trên 3 cấu hình: iPad dọc sáng, iPad dọc tối và iPhone. Mỗi cấu hình qua 14 trang.</p>
+<div class="scroll"><table>
+<thead><tr><th>Hạng mục</th><th>Đã kiểm tra</th><th>Kết quả</th></tr></thead>
+<tbody>
+<tr><td>Bảo mật: chèn mã độc (XSS)</td><td>Nhét mã độc vào mọi trường dữ liệu (ghi chú, từ riêng, cài đặt, link YouTube, trang ô li, đường dẫn) rồi mở 22 trang</td><td><span class="tag ok">Đã sửa</span> Tìm ra 1 lỗ hổng thật: giá trị tốc độ đọc được đưa thẳng vào trang. Giờ mọi cài đặt được kiểm tra kiểu và giới hạn khi đọc vào, kể cả dữ liệu đồng bộ từ máy khác. Chạy lại: 0 lỗ hổng.</td></tr>
+<tr><td>Bảo mật: link và ảnh</td><td>Link <code>javascript:</code>, đường dẫn ảnh <code>../</code></td><td><span class="tag ok">An toàn</span> Chỉ nhận link https://youtube.com hoặc youtu.be; mã ảnh được mã hóa.</td></tr>
+<tr><td>Quyền riêng tư</td><td>Quy tắc database</td><td><span class="tag ok">An toàn</span> Tiến độ nằm ở <code>data/users/&lt;id&gt;</code>, chỉ chính người đó đọc được, kể cả chủ trang cũng không đọc được.</td></tr>
+<tr><td>Người mở bằng link chia sẻ</td><td>Database cho đọc nhưng không cho ghi</td><td><span class="tag ok">Đã sửa</span> Trước đây báo "Lỗi đồng bộ" mãi và thử lại mỗi 15 giây. Giờ app chuyển sang lưu trên máy và báo rõ cho người dùng. Đã có test mới.</td></tr>
+<tr><td>Mở 2 tab cùng lúc</td><td>Tab A đổi cài đặt, tab B học tiếp</td><td><span class="tag ok">Đã sửa</span> Trước đây tab lưu sau ghi đè tab trước. Giờ hai tab tự gộp tiến độ của nhau.</td></tr>
+<tr><td>Dữ liệu trên máy bị hỏng</td><td>Ghi JSON hỏng vào bộ nhớ</td><td><span class="tag ok">Đã sửa</span> App vẫn mở được và giữ lại một bản sao của dữ liệu hỏng thay vì xóa.</td></tr>
+<tr><td>Qua nửa đêm</td><td>Mở app liên tục qua 0 giờ</td><td><span class="tag ok">Đã sửa</span> Trang Hôm nay tự chuyển sang ngày mới.</td></tr>
+<tr><td>Tốc độ tải lần đầu</td><td>Mạng 4G chậm (1,6 Mbps, trễ 150 ms) và wifi</td><td><span class="tag ok">Tốt</span> Wifi: hiện nội dung sau 0,24 s. 4G chậm: 3 s khi chưa nén; Cloudflare/GitHub Pages tự nén còn khoảng 125 KB, tức khoảng 1 s.</td></tr>
+<tr><td>Tốc độ khi nhiều dữ liệu</td><td>CPU chậm 4×, 609 từ đến hạn, 400 ngày lịch sử</td><td><span class="tag ok">Tốt</span> Mở Sổ từ khoảng 30 ms, chấm thẻ khoảng 8 ms.</td></tr>
+<tr><td>Tương phản màu (WCAG AA)</td><td>axe-core trên 42 lần mở trang</td><td><span class="tag ok">Đã sửa</span> Có 28 lỗi: pinyin thanh 2 màu cam nhạt, nút trên thanh đầu trang, chữ mờ trong thẻ đỏ. Đã chỉnh màu; còn 0 lỗi.</td></tr>
+<tr><td>Vùng chạm</td><td>Nút nhỏ hơn 32 px</td><td><span class="tag ok">Đã sửa</span> Thanh trượt tốc độ đọc cao 16 px, nay là 36 px.</td></tr>
+<tr><td>Giao diện</td><td>Tràn ngang, chế độ tối, điện thoại</td><td><span class="tag ok">Tốt</span> Không trang nào tràn ngang; trang ô li vẫn nền trắng ở chế độ tối; không có lỗi JS.</td></tr>
+<tr><td>Phụ thuộc bên ngoài</td><td>Các host được gọi</td><td><span class="tag ok">Tốt</span> Chỉ còn Google Fonts (không bắt buộc). Thư viện viết chữ và dữ liệu nét đều có sẵn trong app.</td></tr>
+</tbody></table></div>
+<p class="mute">Sau khi sửa: e2e 51/51, đồng bộ 18/18, benchmark 100/100.</p>
+
+<h2>Cần làm trước khi công khai ngoài Claude</h2>
+<ul>
+  <li><span class="tag ok">Xong</span> Service worker, manifest và biểu tượng iPad: mở từ Màn hình chính và dùng được khi mất mạng.</li>
+  <li><span class="tag ok">Xong</span> Xuất và nhập file sao lưu. Ngoài Claude không có đồng bộ tài khoản; nếu muốn đồng bộ tự động, có thể thêm Supabase hoặc Firebase sau.</li>
+  <li><span class="tag ok">Xong</span> Ghi đúng tác giả và giấy phép cho 133 ảnh Wikimedia, có trang nguồn ảnh; đã bỏ 31 ảnh bị loại.</li>
+  <li><span class="tag part">Nên</span> Thêm Content-Security-Policy; dùng font hệ thống hoặc tự host font để không gửi IP người dùng sang Google.</li>
+  <li><span class="tag part">Nên</span> Thêm trang "Quyền riêng tư" ngắn: dữ liệu chỉ nằm trên máy, không thu thập gì.</li>
+  <li><span class="tag part">Nên</span> Ẩn các tính năng chỉ có trong Claude khi chạy ngoài Claude: giọng Claude, tải ảnh lên sổ tay, đọc chính tả.</li>
+</ul>
+
+<h2>Ý tưởng cải thiện</h2>
+<h3>Học hiệu quả hơn</h3>
+<ul>
+  <li><span class="tag ok">Xong</span> <b>Chấm điểm thanh điệu</b>: xem phần “Mới trong vòng 5”.</li>
+  <li><b>Cặp thanh dễ nhầm:</b> bài nghe chọn giữa 买/卖, 汤/糖, 是/十 để luyện tai.</li>
+  <li><b>Thẻ ôn theo câu:</b> sau khi một từ đã thuộc lâu, thẻ ôn chuyển sang điền từ vào câu thay vì nhìn từ đơn.</li>
+  <li><b>Ôn lỗi của chính mình:</b> gom các câu làm sai trong Luyện tập thành một bộ thẻ riêng.</li>
+  <li><span class="tag ok">Xong</span> <b>Đề thi thử HSK1–3 đúng format</b>: xem phần “Mới trong vòng 5”. Bước tiếp theo nên làm là thêm nhiều đề hơn để thi lại không bị trùng câu.</li>
+  <li><b>Hán Việt làm cầu nối:</b> nhóm từ theo âm Hán Việt quen (国 quốc → 中国, 国家) để người Việt đoán nghĩa nhanh hơn.</li>
+</ul>
+<h3>Giữ động lực</h3>
+<ul>
+  <li>Nhắc học mỗi ngày bằng thông báo, vì iPad cho phép web app ở Màn hình chính gửi thông báo.</li>
+  <li>Thẻ "giữ chuỗi ngày" cho ngày bận: 5 phút ôn vẫn tính.</li>
+  <li>Tổng kết tuần: số từ mới, từ đã thuộc lâu, thời gian học, so với tuần trước.</li>
+  <li>Mở khóa truyện và bài hát mới theo tiến độ, để mỗi mốc có phần thưởng.</li>
+</ul>
+<h3>Dành cho người dùng công khai</h3>
+<ul>
+  <li>Bài kiểm tra đầu vào để người đã biết HSK1 bỏ qua các bài đầu.</li>
+  <li>Chọn mục tiêu ngay khi mở lần đầu (HSK1/2/3, số phút mỗi ngày).</li>
+  <li>Nút "Báo lỗi nội dung" ở mỗi từ và câu, để người học góp ý khi thấy dịch sai.</li>
+  <li>Thống kê ẩn danh (ví dụ Cloudflare Web Analytics, không cookie) để biết bài nào nhiều người bỏ dở.</li>
+</ul>
+
+<h2>Việc còn lại</h2>
+<ul>
+  <li><span class="tag ok">Xong</span> "Lỗi hay mắc" đã có cho cả 55 bài (thêm 35 cặp Sai/Đúng cho bài 19–55); câu ví dụ không còn dùng từ của bài sau; mọi nút ≥ 40px, mọi chữ ≥ 14px.</li>
+  <li><span class="tag part">Vừa</span> Chưa chạy thử trên Safari thật: môi trường này chỉ có Chromium, nên giọng đọc và Apple Pencil cần bạn thử trên iPad.</li>
+  <li><span class="tag ok">Xong</span> Số phút học trên nhiều máy trong cùng ngày nay được cộng dồn.</li>
+</ul>
+
+<h2>Nhiều người dùng cùng lúc</h2>
+<p>Trang là các tệp tĩnh, nên nhiều người mở cùng lúc không làm chậm hay sập. Tiến độ của mỗi người lưu riêng trong tài khoản claude.ai của họ. Muốn người khác dùng, bạn chia sẻ link từ trang trên claude.ai; người ngoài tổ chức chỉ lưu được tiến độ trên thiết bị của họ, và chỉ người có quyền chỉnh sửa mới tải ảnh lên Sổ tay được.</p>
+
+<footer>Kiểm thử lần cuối (vòng 5): benchmark 100/100, e2e 51/51, đồng bộ 18/18, thi thử 3 cấp chạy hết không lỗi, chấm thanh 3/3 ca, offline 152/152 file, XSS 0, axe tương phản 0 (từ vòng 4). Báo cáo chi tiết của từng agent nằm trong thư mục test/reviews của dự án.</footer>
+</main>
+</body>
+</html>

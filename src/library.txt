@@ -1,0 +1,227 @@
+# Thư viện: truyện (@story), bài hát (@song), thơ (@poem).
+# Dòng "- " là một câu: chữ Hán tách từ bằng dấu cách | nghĩa tiếng Việt [| âm Hán Việt cho thơ].
+# "=" bắt đầu một trang mới của truyện. Từ có dạng 只{zhī} ép cách đọc.
+
+@story|cat|小猫找妈妈|Mèo con tìm mẹ|1|cat|Mèo con Mimi đi tìm mẹ và hỏi từng con vật nó gặp. Dùng từ HSK1–2, rất hợp để bắt đầu.
+=
+- 这 是 一 只{zhī} 小猫 。|Đây là một chú mèo con.
+- 小猫 叫 咪咪 。|Mèo con tên là Mimi.
+=
+- 今天 ， 咪咪 找 不{bu} 到 妈妈 了 。|Hôm nay, Mimi không tìm thấy mẹ đâu cả.
+- 它 很 不 高兴 。|Nó rất buồn.
+=
+- 咪咪 看见 一 只{zhī} 狗 。|Mimi nhìn thấy một chú chó.
+- “ 你 是 我 妈妈 吗 ？ ”|“Bạn có phải là mẹ tớ không?”
+- “ 我 不 是 你 妈妈 ， 我 是 狗 。 ”|“Tớ không phải mẹ cậu, tớ là chó.”
+=
+- 咪咪 看见 一 只{zhī} 鸟 。|Mimi nhìn thấy một chú chim.
+- “ 你 是 我 妈妈 吗 ？ ”|“Bạn có phải là mẹ tớ không?”
+- “ 不 是 。 我 会 飞 ， 你 妈妈 不 会 飞 。 ”|“Không phải. Tớ biết bay, mẹ cậu không biết bay.”
+=
+- 咪咪 太 累 了 。|Mimi mệt quá rồi.
+- 它 坐 在 椅子 下面 哭 了 。|Nó ngồi dưới gầm ghế và khóc.
+=
+- 这 时候 ， 咪咪 听 到 ： “ 喵 ， 喵 ！ ”|Đúng lúc đó, Mimi nghe thấy: “Meo, meo!”
+- 是 妈妈 ！|Là mẹ!
+- “ 咪咪 ， 我 在 这儿 ！ ”|“Mimi ơi, mẹ ở đây!”
+=
+- 咪咪 非常 高兴 。|Mimi vô cùng vui sướng.
+- 它 和 妈妈 一起 回 家 了 。|Nó cùng mẹ về nhà.
+
+@story|day|我的一天|Một ngày của tôi|1|day|Bạn nhỏ Tiểu Minh kể về một ngày đi học: giờ giấc, ăn uống, học hành. Ôn số đếm và giờ.
+=
+- 我 叫 小明 ， 今年 八 岁 。|Tớ tên là Tiểu Minh, năm nay tám tuổi.
+- 我 是 学生 。|Tớ là học sinh.
+=
+- 早上 七 点 ， 我 起床 。|Bảy giờ sáng, tớ thức dậy.
+- 我 吃 一 个 鸡蛋 ， 喝 一 杯 牛奶 。|Tớ ăn một quả trứng, uống một cốc sữa.
+=
+- 八 点 ， 我 坐 公共汽车 去 学校 。|Tám giờ, tớ đi xe buýt đến trường.
+- 我 的 学校 很 大 ， 也 很 漂亮 。|Trường của tớ rất to, cũng rất đẹp.
+=
+- 上午 ， 我们 学习 汉语 。|Buổi sáng, chúng tớ học tiếng Trung.
+- 老师 说 ： “ 你们 写 得 很 好 ！ ”|Cô giáo nói: “Các em viết rất đẹp!”
+=
+- 中午 ， 我 和 同学 一起 吃 米饭 。|Buổi trưa, tớ cùng các bạn ăn cơm.
+- 下午 ， 我们 去 打 篮球 。|Buổi chiều, chúng tớ đi chơi bóng rổ.
+=
+- 晚上 ， 我 和 爸爸 妈妈 看 电视 。|Buổi tối, tớ xem ti vi cùng bố mẹ.
+- 九 点 ， 我 睡觉 了 。 晚安 ！|Chín giờ, tớ đi ngủ. Chúc ngủ ngon!
+
+@story|rabbit|守株待兔|Ôm cây đợi thỏ|2|stump|Truyện ngụ ngôn cổ (thời Chiến Quốc): một người nông dân bỏ ruộng để ngồi chờ thỏ tự đâm vào gốc cây.
+=
+- 很 久 以前 ， 有 一 个 农民 。|Ngày xửa ngày xưa, có một người nông dân.
+- 他 每 天 都 在 田 里 工作 。|Ngày nào ông ấy cũng làm việc ngoài ruộng.
+=
+- 田 旁边 有 一 棵 大 树 。|Bên cạnh ruộng có một cái cây to.
+- 有 一 天 ， 一 只{zhī} 兔子 跑 得 非常 快 ……|Một hôm, có một con thỏ chạy rất nhanh…
+=
+- 兔子 撞 到 了 树 上 ， 死 了 。|Con thỏ đâm vào gốc cây và chết.
+- 农民 很 高兴 ： “ 太 好 了 ！ 今天 有 肉 吃 ！ ”|Người nông dân rất vui: “Tuyệt quá! Hôm nay có thịt ăn rồi!”
+=
+- 他 想 ： “ 明天 还 会 有 兔子 吧 ？ ”|Ông ấy nghĩ: “Ngày mai chắc lại có thỏ nữa nhỉ?”
+- 他 不 工作 了 ， 每 天 坐 在 树 旁边 等 。|Ông ấy không làm việc nữa, ngày nào cũng ngồi bên gốc cây chờ.
+=
+- 一 天 ， 两 天 ， 一 个 月 ……|Một ngày, hai ngày, rồi một tháng…
+- 兔子 没 有 来 ， 田 里 的 草 很 高 了 。|Thỏ không đến, cỏ trong ruộng đã mọc cao.
+=
+- 我们 不 能 只 等 好 运气{yùnqi} ， 要 自己 努力 。|Chúng ta không thể chỉ chờ vận may, phải tự mình cố gắng.
+
+@story|crow|乌鸦喝水|Quạ uống nước|2|crow|Truyện ngụ ngôn (Aesop): chú quạ khát nước nghĩ ra cách thả sỏi vào bình.
+=
+- 天气 很 热 。|Trời rất nóng.
+- 一 只{zhī} 乌鸦 很 渴 ， 想 找 水 喝 。|Một chú quạ rất khát, muốn tìm nước uống.
+=
+- 它 看见 一 个 瓶子 ， 瓶子 里 有 水 。|Nó nhìn thấy một cái bình, trong bình có nước.
+- 但是 水 很 少 ， 瓶子 口 很 小 。|Nhưng nước rất ít, miệng bình lại rất nhỏ.
+=
+- 乌鸦 喝 不{bu} 到 水 。 怎么 办 呢 ？|Quạ không uống được nước. Phải làm sao đây?
+=
+- 它 看见 旁边 有 很 多 小 石头 。|Nó thấy bên cạnh có rất nhiều viên sỏi nhỏ.
+- 它 想 到 了 一 个 好 办法 ！|Nó nghĩ ra một cách hay!
+=
+- 乌鸦 把 石头 一 个 一 个 地 放 进 瓶子 里 。|Quạ thả từng viên sỏi một vào trong bình.
+- 水 慢慢 地 高 了 。|Nước dần dần dâng lên.
+=
+- 乌鸦 终于 喝 到 水 了 ！|Cuối cùng quạ cũng uống được nước!
+- 它 真 聪明 ！|Nó thật thông minh!
+
+@story|race|龟兔赛跑|Rùa và Thỏ chạy thi|2|race|Truyện ngụ ngôn (Aesop): thỏ kiêu ngạo ngủ quên, rùa chậm mà chắc về đích trước.
+=
+- 兔子 跑 得 很 快 ， 乌龟 走 得 很 慢 。|Thỏ chạy rất nhanh, rùa đi rất chậm.
+- 兔子 笑 乌龟 ： “ 你 太 慢 了 ！ ”|Thỏ cười rùa: “Cậu chậm quá!”
+=
+- 乌龟 说 ： “ 我们 比赛 吧 ！ ”|Rùa nói: “Chúng ta thi chạy đi!”
+- 兔子 说 ： “ 好 啊 ！ 我 一定 是 第一 ！ ”|Thỏ nói: “Được thôi! Tớ chắc chắn về nhất!”
+=
+- 比赛 开始 了 。 兔子 跑 得 非常 快 。|Cuộc thi bắt đầu. Thỏ chạy rất nhanh.
+- 乌龟 一直 慢慢 地 走 。|Rùa cứ chậm rãi bước đi.
+=
+- 兔子 想 ： “ 乌龟 太 慢 了 ， 我 先 睡 一会儿 吧 。 ”|Thỏ nghĩ: “Rùa chậm quá, mình ngủ một lát đã.”
+- 它 在 大 树 下面 睡觉 了 。|Nó nằm ngủ dưới gốc cây to.
+=
+- 乌龟 没 有 休息 ， 一直 往 前 走 。|Rùa không nghỉ, cứ thế đi về phía trước.
+=
+- 兔子 醒 来 的 时候 ， 乌龟 已经 到 了 ！|Khi thỏ tỉnh dậy, rùa đã về đến đích rồi!
+- 慢 一点儿 没 关系 ， 别 停 下来 。|Chậm một chút không sao, đừng dừng lại.
+
+@story|sprout|拔苗助长|Nhổ mạ giúp lúa lớn|3|sprout|Truyện ngụ ngôn cổ (sách Mạnh Tử): sốt ruột muốn lúa lớn nhanh, người nông dân kéo cây lên và làm hỏng cả ruộng.
+=
+- 以前 有 一 个 农民 ， 他 种{zhòng} 了 很 多 小 苗 。|Ngày trước có một người nông dân trồng rất nhiều cây mạ non.
+=
+- 他 每 天 都 去 田 里 看 。|Ngày nào ông ấy cũng ra ruộng xem.
+- “ 小 苗 怎么 长{zhǎng} 得 这么 慢 ？ ” 他 很 着急 。|“Sao mạ lớn chậm thế này?” Ông ấy rất sốt ruột.
+=
+- 他 想 了 一 个 办法 ： 把 每 一 棵 小 苗 都 拔 高 一点儿 。|Ông nghĩ ra một cách: kéo từng cây mạ lên cao một chút.
+=
+- 他 从 早上 一直 忙 到 晚上 ， 非常 累 。|Ông bận rộn từ sáng đến tối, vô cùng mệt mỏi.
+- 回 到 家 ， 他 说 ： “ 今天 我 帮 小 苗 长{zhǎng} 高 了 ！ ”|Về đến nhà, ông nói: “Hôm nay tôi giúp mạ lớn cao rồi!”
+=
+- 他 的 儿子 马上 跑 到 田 里 看 。|Con trai ông lập tức chạy ra ruộng xem.
+- 小 苗 都 死 了 。|Tất cả cây mạ đều chết hết.
+=
+- 做 事情 不 能 太 着急 ， 要 慢慢 来 。|Làm việc gì cũng không được quá nóng vội, phải từ từ.
+
+@story|snake|画蛇添足|Vẽ rắn thêm chân|3|snake|Truyện ngụ ngôn cổ (Chiến Quốc sách): vẽ xong rắn còn thêm chân nên mất bình rượu.
+=
+- 有 几 个 人 只 有 一 壶 酒 。|Có mấy người mà chỉ có một bình rượu.
+- 一 个 人 说 ： “ 我们 比赛 画 蛇 吧 ！ 谁 先 画 完 ， 谁 喝 酒 。 ”|Một người nói: “Chúng ta thi vẽ rắn đi! Ai vẽ xong trước thì được uống rượu.”
+=
+- 大家 都 同意 了 ， 开始 在 地{dì} 上 画 。|Mọi người đều đồng ý và bắt đầu vẽ trên mặt đất.
+=
+- 一 个 人 很 快 就 画 完 了 。|Một người rất nhanh đã vẽ xong.
+- 他 看 别人 还 没 画 完 ， 就 说 ： “ 我 再 给 蛇 画 几 只{zhī} 脚 ！ ”|Thấy người khác chưa vẽ xong, anh ta nói: “Tôi vẽ thêm mấy cái chân cho rắn!”
+=
+- 他 还 没 画 完 脚 ， 另 一 个 人 已经 画 好 了 。|Anh ta vẽ chân chưa xong thì người khác đã vẽ xong rồi.
+=
+- 那 个 人 拿 起 酒 说 ： “ 蛇 没 有 脚 ！ 你 画 的 不 是 蛇 。 ”|Người đó cầm bình rượu lên nói: “Rắn làm gì có chân! Cái anh vẽ không phải là rắn.”
+- 他 把 酒 喝 了 。|Rồi người đó uống hết bình rượu.
+=
+- 做 完 了 就 好 ， 别 做 不 需要 的 事情 。|Làm xong là được, đừng làm thêm những việc không cần thiết.
+
+@story|panda|熊猫的生日|Sinh nhật của gấu trúc|3|panda|Truyện tự sáng tác: các bạn trong rừng chuẩn bị quà và bánh cho gấu trúc Bối Bối. Ôn từ HSK2–3.
+=
+- 今天 是 熊猫 贝贝 的 生日 。|Hôm nay là sinh nhật của gấu trúc Bối Bối.
+- 它 的 朋友 们 都 很 忙 。|Các bạn của nó đều rất bận rộn.
+=
+- 小 兔子 送 贝贝 一 个 很 大 的 蛋糕 。|Thỏ con tặng Bối Bối một chiếc bánh ga-tô thật to.
+- 小 鸟 给 贝贝 唱歌 。|Chim nhỏ hát tặng Bối Bối.
+=
+- 小 猴子 拿 来 很 多 香蕉 和 葡萄 。|Khỉ con mang đến rất nhiều chuối và nho.
+=
+- 大家 一起 说 ： “ 祝 你 生日 快乐 ！ ”|Mọi người cùng nói: “Chúc bạn sinh nhật vui vẻ!”
+- 贝贝 高兴 地 笑 了 。|Bối Bối vui vẻ cười.
+=
+- 贝贝 说 ： “ 谢谢 你们 ！ 这 是 我 最 快乐 的 一 天 ！ ”|Bối Bối nói: “Cảm ơn các bạn! Đây là ngày hạnh phúc nhất của tớ!”
+=
+- 有 朋友 真 好 ！|Có bạn bè thật tuyệt!
+
+@song|tigers|两只老虎|Hai con hổ|Giai điệu quen thuộc “Kìa con bướm vàng” (Frère Jacques). Bạn có thể hát ngay!|两只老虎 儿歌
+- 两 只{zhī} 老虎 ， 两 只{zhī} 老虎 ，|Hai con hổ, hai con hổ,
+- 跑 得 快 ， 跑 得 快 。|Chạy thật nhanh, chạy thật nhanh.
+- 一 只{zhī} 没 有 眼睛 ，|Một con không có mắt,
+- 一 只{zhī} 没 有 尾巴 ，|Một con không có đuôi,
+- 真 奇怪 ！ 真 奇怪 ！|Thật kỳ lạ! Thật kỳ lạ!
+@song|star|小星星|Ngôi sao nhỏ|Giai điệu “Twinkle Twinkle Little Star”.|小星星 儿歌 一闪一闪亮晶晶
+- 一闪一闪{yìshǎnyìshǎn} 亮晶晶 ，|Lấp la lấp lánh sáng long lanh,
+- 满 天 都 是 小 星星{xīngxing} 。|Khắp trời đầy những ngôi sao nhỏ.
+- 挂 在 天 上 放 光明 ，|Treo trên bầu trời tỏa ánh sáng,
+- 好像 许多 小 眼睛 。|Giống như bao nhiêu đôi mắt nhỏ.
+- 一闪一闪{yìshǎnyìshǎn} 亮晶晶 ，|Lấp la lấp lánh sáng long lanh,
+- 满 天 都 是 小 星星{xīngxing} 。|Khắp trời đầy những ngôi sao nhỏ.
+@song|friend|找朋友|Tìm bạn|Đồng dao Trung Quốc, vừa hát vừa đi tìm bạn, chào và bắt tay.|找朋友 儿歌
+- 找 呀 找 呀 找 朋友 ，|Tìm à tìm à tìm bạn,
+- 找 到 一 个 好 朋友 。|Tìm được một người bạn tốt.
+- 敬 个 礼 ， 握 握 手 ，|Chào một cái, bắt bắt tay,
+- 你 是 我 的 好 朋友 。|Bạn là bạn tốt của tôi.
+- 再见 ！|Tạm biệt!
+@song|newyear|新年好|Chúc mừng năm mới|Giai điệu dân ca Anh “Happy New Year”, rất phổ biến dịp Tết.|新年好 儿歌
+- 新年 好 呀 ， 新年 好 呀 ，|Chúc mừng năm mới, chúc mừng năm mới,
+- 祝贺 大家 新年 好 。|Chúc mọi người năm mới tốt lành.
+- 我们 唱歌 ， 我们 跳舞 ，|Chúng ta ca hát, chúng ta nhảy múa,
+- 祝贺 大家 新年 好 。|Chúc mọi người năm mới tốt lành.
+@song|birthday|生日快乐|Chúc mừng sinh nhật|Giai điệu “Happy Birthday” ai cũng biết.|生日快乐歌 中文
+- 祝 你 生日 快乐 ，|Chúc bạn sinh nhật vui vẻ,
+- 祝 你 生日 快乐 ，|Chúc bạn sinh nhật vui vẻ,
+- 祝 你 幸福 ， 祝 你 健康 ，|Chúc bạn hạnh phúc, chúc bạn khỏe mạnh,
+- 祝 你 生日 快乐 ！|Chúc bạn sinh nhật vui vẻ!
+@song|bunny|小兔子乖乖|Thỏ con ngoan ngoãn|Đồng dao dân gian: sói giả giọng mẹ gọi cửa, thỏ con thông minh không mở.|小兔子乖乖 儿歌
+- 小 兔子 乖乖 ， 把 门儿{ménr} 开开 ，|Thỏ con ngoan ơi, mở cửa ra nào,
+- 快 点儿{diǎnr} 开开 ， 我 要 进来 。|Mở nhanh lên nào, ta muốn vào nhà.
+- 不 开 不 开 我 不 开 ，|Không mở không mở, con không mở,
+- 妈妈 没 回来 ， 谁 来 也 不 开 。|Mẹ chưa về nhà, ai đến cũng không mở.
+@song|tiger5|一二三四五|Một hai ba bốn năm|Bài đồng dao đếm số nổi tiếng nhất của trẻ em Trung Quốc.|一二三四五上山打老虎 儿歌
+- 一 二 三 四 五 ，|Một hai ba bốn năm,
+- 上 山 打{dǎ} 老虎{lǎohǔ} 。|Lên núi đánh hổ.
+- 老虎 没 打 到 ，|Hổ không đánh được,
+- 打 到 小 松鼠 。|Lại bắt được sóc con.
+- 松鼠 有 几 只{zhī} ？|Sóc có mấy con?
+- 让 我 数{shǔ} 一{yi} 数{shǔ} 。|Để tôi đếm thử xem.
+- 数{shǔ} 来 又 数{shǔ} 去 ，|Đếm tới rồi đếm lui,
+- 一 二 三 四 五 。|Một hai ba bốn năm.
+@song|mouse|小老鼠上灯台|Chuột nhắt leo chân đèn|Đồng dao dân gian vui nhộn về chú chuột ăn vụng dầu.|小老鼠上灯台 儿歌
+- 小 老鼠 ， 上 灯台 ，|Chuột nhắt nhỏ, leo chân đèn,
+- 偷 油 吃 ， 下 不{bu} 来 。|Ăn vụng dầu, không xuống được.
+- 喵 喵 喵 ， 猫 来 了 ，|Meo meo meo, mèo tới rồi,
+- 叽里咕噜{jīligūlū} 滚 下来 。|Lăn lông lốc xuống ngay.
+
+@poem|moon|静夜思|Tĩnh dạ tứ (Cảm nghĩ trong đêm thanh tĩnh)|李白|Lý Bạch (701–762)|Bài thơ nổi tiếng nhất Trung Quốc, trẻ em nào cũng thuộc.
+- 床 前 明 月 光 ，|Đầu giường ánh trăng sáng,|Sàng tiền minh nguyệt quang,
+- 疑 是 地{dì} 上 霜 。|Ngỡ là sương trên đất.|Nghi thị địa thượng sương.
+- 举 头 望 明 月 ，|Ngẩng đầu nhìn trăng sáng,|Cử đầu vọng minh nguyệt,
+- 低 头 思 故 乡 。|Cúi đầu nhớ cố hương.|Đê đầu tư cố hương.
+@poem|spring|春晓|Xuân hiểu (Sáng mùa xuân)|孟浩然|Mạnh Hạo Nhiên (689–740)|Buổi sáng mùa xuân ngủ say, tỉnh dậy nghe chim hót.
+- 春 眠 不 觉 晓 ，|Giấc xuân say chẳng biết trời sáng,|Xuân miên bất giác hiểu,
+- 处 处 闻 啼 鸟 。|Khắp nơi nghe tiếng chim hót.|Xứ xứ văn đề điểu.
+- 夜 来 风 雨 声 ，|Đêm qua tiếng gió mưa,|Dạ lai phong vũ thanh,
+- 花 落 知 多 少 。|Hoa rụng biết bao nhiêu.|Hoa lạc tri đa thiểu.
+@poem|goose|咏鹅|Vịnh nga (Vịnh con ngỗng)|骆宾王|Lạc Tân Vương (khoảng 640–684)|Tương truyền tác giả viết bài này năm 7 tuổi.
+- 鹅 ， 鹅 ， 鹅 ，|Ngỗng, ngỗng, ngỗng,|Nga, nga, nga,
+- 曲 项 向 天 歌 。|Cong cổ hướng trời ca.|Khúc hạng hướng thiên ca.
+- 白 毛 浮 绿 水 ，|Lông trắng nổi nước biếc,|Bạch mao phù lục thủy,
+- 红 掌 拨 清 波 。|Chân hồng khua sóng trong.|Hồng chưởng bát thanh ba.
+@poem|farmer|悯农|Mẫn nông (Thương người nông dân)|李绅|Lý Thân (772–846)|Nhắc trẻ em quý từng hạt cơm.
+- 锄 禾 日 当 午 ，|Làm cỏ lúa giữa trưa nắng,|Sừ hòa nhật đương ngọ,
+- 汗 滴 禾 下 土 。|Mồ hôi rơi xuống đất.|Hãn trích hòa hạ thổ.
+- 谁 知 盘 中 餐 ，|Ai biết bát cơm đầy,|Thùy tri bàn trung xan,
+- 粒 粒 皆 辛 苦 。|Mỗi hạt đều cay đắng.|Lạp lạp giai tân khổ.
