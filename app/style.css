@@ -414,3 +414,8 @@ textarea.backup{font-size:16px}
 .credits img{width:56px;height:56px;object-fit:cover;border-radius:10px;flex:none}
 .credits a{word-break:break-word}
 label.btn{cursor:pointer}
+.exsets{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-bottom:14px}
+.exset{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:64px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.exset b{font-size:17px}
+.exset.on{border-color:var(--red);background:var(--red-soft)}
+.exset .okc{color:var(--ok);font-weight:600}

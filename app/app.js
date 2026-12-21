@@ -2379,10 +2379,31 @@ function exampleSents(lv) {
   L.filter(l => l.level <= lv && l.g && l.g.ex).forEach(l => l.g.ex.forEach(e => out.push({ s: e.t.join(''), t: e.t, vi: e.vi })));
   return out;
 }
-function buildExam(lv) {
-  const B = window.HSK_EXAM[lv], spec = EXAM_SPEC[lv];
-  const picW = shuffle(W.filter(w => w.lv && w.lv <= lv && hasPic(w)));
-  const sents = shuffle(exampleSents(lv));
+// Fixed papers: Đề 1..EXAM_SETS each get their own share of the item bank (no bank item appears in two papers) and a seed,
+// so a paper is the same every time it is retaken. Set 0 is a fresh random mix of the whole bank.
+const EXAM_SETS = 4;
+const seeded = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+function examBank(lv, set) {
+  const B = window.HSK_EXAM[lv];
+  if (!set) return B;
+  const share = (arr, by = () => 0) => { const groups = {}; (arr || []).forEach(x => (groups[by(x)] = groups[by(x)] || []).push(x)); return Object.values(groups).flatMap(g => g.filter((x, i) => i % EXAM_SETS === set - 1)); };
+  return { qa: share(B.qa, x => x[3] ? 'p' : 'n'), dq: share(B.dq, x => x[0].length >= 4 ? 'l' : 's'), tf: share(B.tf), pq: share(B.pq) };
+}
+function buildExam(lv, set = 0) {
+  if (!set) return buildExamFrom(lv, 0);
+  const rnd = Math.random;
+  try { Math.random = seeded(lv * 1000 + set); return buildExamFrom(lv, set); } finally { Math.random = rnd; }
+}
+function buildExamFrom(lv, set) {
+  const B = examBank(lv, set), all = window.HSK_EXAM[lv], spec = EXAM_SPEC[lv];
+  // the generated parts walk one fixed order, each paper starting a quarter further on, so papers rarely share them either
+  const rot = a => {
+    if (!set) return shuffle(a);
+    const rnd = Math.random; Math.random = seeded(lv * 77); const b = shuffle(a); Math.random = rnd;
+    const k = Math.floor((set - 1) * b.length / EXAM_SETS); return b.slice(k).concat(b.slice(0, k));
+  };
+  const picW = rot(W.filter(w => w.lv && w.lv <= lv && hasPic(w)));
+  const sents = rot(exampleSents(lv));
   const used = new Set(); const take = (arr, n, ok = () => true) => { const r = []; for (const x of arr) { if (r.length >= n) break; const k = JSON.stringify(x).slice(0, 80); if (!used.has(k) && ok(x)) { used.add(k); r.push(x); } } return r; };
   const otherPics = (h, n) => pick(picW.filter(w => w.h !== h), n);
   const qaAll = shuffle(B.qa.slice()), dqAll = shuffle(B.dq.slice());
@@ -2407,7 +2428,7 @@ function buildExam(lv) {
       return r;
     },
     dlgPic: (n, mode) => take(qaAll, n, x => x[3] && hasPic(WB[x[3]])).map(x => {
-      const opts = shuffle([WB[x[3]]].concat(pick(B.qa.filter(y => y[3] && y[3] !== x[3] && hasPic(WB[y[3]])).map(y => WB[y[3]]), 3)));
+      const opts = shuffle([WB[x[3]]].concat(pick(uniq(all.qa.filter(y => y[3] && y[3] !== x[3] && hasPic(WB[y[3]])).map(y => y[3])).map(h => WB[h]), 3)));
       return { type: 'choice', mode, lines: ['女：' + x[0], '男：' + x[1]], vi: x[2], opts: opts.map(w => ({ pic: w.h })), ans: opts.findIndex(w => w.h === x[3]) };
     }),
     dq: (n, mode, len) => take(dqAll, n, x => len === 'long' ? x[0].length >= 4 : len === 'short' ? x[0].length <= 3 : true).map(x => {
@@ -2415,7 +2436,7 @@ function buildExam(lv) {
       return { type: 'choice', mode, lines: x[0].concat(['问：' + x[1]]), q: x[1], vi: x[4], opts: order.map(k => ({ zh: x[2][k] })), ans: order.indexOf(x[3]) };
     }),
     qa: n => take(qaAll, n).map(x => {
-      const wrong = pick(B.qa.filter(y => y !== x).map(y => y[1]), 3), opts = shuffle([x[1]].concat(wrong));
+      const wrong = pick(uniq(all.qa.filter(y => y !== x && y[1] !== x[1]).map(y => y[1])), 3), opts = shuffle([x[1]].concat(wrong));
       return { type: 'choice', mode: 'text', text: x[0], vi: x[2], opts: opts.map(z => ({ zh: z })), ans: opts.indexOf(x[1]) };
     }),
     tf: (n, mode) => take(shuffle(B.tf.slice()), n).map(x => ({ type: 'tf', mode, passage: x[0], text: '★ ' + x[1], vi: x[3], ans: x[2] })),
@@ -2458,10 +2479,11 @@ function buildExam(lv) {
   const secs = spec.secs.map(sec => ({ name: sec.name, parts: sec.parts.map(([kind, n, instr, mode, extra]) => ({ instr, items: mk[kind](n, mode, extra) })) }));
   const items = [];
   secs.forEach((sec, si) => sec.parts.forEach((p, pi) => p.items.forEach(it => { it.sec = si; it.part = pi; it.instr = p.instr; items.push(it); })));
-  return { lv, spec, secs, items, ans: items.map(() => null) };
+  return { lv, set, spec, secs, items, ans: items.map(() => null) };
 }
 
 let examState = null;
+const examUI = {};
 Object.defineProperty(window, '__examState', { get: () => examState }); // read-only, for tests
 // in-page confirm (window.confirm is blocked inside some sandboxes)
 function askExam(msg, ok, cb) {
@@ -2478,20 +2500,25 @@ function renderExam(lv) {
   cleanup.push(() => { if (examState) { examState.stopped = true; clearInterval(examState.timer); try { speechSynthesis.cancel(); } catch { } } });
   if (examState && examState.lv === lv && !examState.doneAt) { examState.stopped = false; drawExam(); startTimer(); return; }
   const best = S.done['exam' + lv];
+  // suggest the first paper not done yet, else the random mix
+  const pickSet = examUI[lv] !== undefined ? examUI[lv] : (Array.from({ length: EXAM_SETS }, (_, i) => i + 1).find(k => !S.done['exam' + lv + '-' + k]) || 0);
   const total = spec.secs.length * 100, nq = spec.secs.reduce((a, s) => a + s.parts.reduce((b, p) => b + p[1], 0), 0);
   view().innerHTML = `<a class="back" href="#path">${ICON.left.replace('<svg', '<svg width="20" height="20"')} Lộ trình</a>
   <div class="card exam-intro" style="max-width:760px;margin:10px auto">
     <h1>Thi thử HSK ${lv}</h1>
     <p>Đề theo đúng cấu trúc bài thi HSK ${lv} (HSK 2.0): <b>${nq} câu</b>, ${spec.secs.map(s => `${s.name} ${s.parts.reduce((b, p) => b + p[1], 0)} câu`).join(', ')}. Mỗi phần 100 điểm, tổng ${total} điểm, <b>đỗ từ ${spec.pass} điểm</b>. Thời gian khoảng ${spec.mins} phút.</p>
     <ul class="small">${spec.secs.map(s => `<li><b>${s.name}:</b> ${s.parts.map(p => p[2].replace(/\.$/, '')).join(' · ')}</li>`).join('')}</ul>
-    <p class="small mute">Câu hỏi được chọn ngẫu nhiên mỗi lần làm, chỉ dùng từ đến HSK ${lv} trong lộ trình. Ảnh trong đề là ảnh gợi nhớ của từ.${spec.py ? ' Đề HSK 1–2 thật có pinyin, bạn có thể tắt pinyin để luyện khó hơn.' : ''}</p>
-    ${best ? `<p class="pill ok">Điểm cao nhất: ${best.score}/${total}${best.score >= spec.pass ? ' · Đỗ' : ''}</p>` : ''}
+    <p class="small mute">Có ${EXAM_SETS} đề cố định, không trùng câu hỏi với nhau. Làm lại đề nào thì gặp đúng đề đó, để so điểm qua từng lần. “Đề trộn” chọn ngẫu nhiên câu hỏi từ cả ${EXAM_SETS} đề. Mọi câu chỉ dùng từ đến HSK ${lv} trong lộ trình; ảnh trong đề là ảnh gợi nhớ của từ.${spec.py ? ' Đề HSK 1–2 thật có pinyin, bạn có thể tắt pinyin để luyện khó hơn.' : ''}</p>
+    <h3 style="margin:14px 0 6px">Chọn đề</h3>
+    <div class="exsets" role="radiogroup" aria-label="Chọn đề">${Array.from({ length: EXAM_SETS + 1 }, (_, i) => (i + 1) % (EXAM_SETS + 1)).map(k => { const r = S.done['exam' + lv + '-' + k]; return `<button type="button" role="radio" class="exset ${k === pickSet ? 'on' : ''}" aria-checked="${k === pickSet}" data-set="${k}"><b>${k ? 'Đề ' + k : 'Đề trộn'}</b><span class="small ${r ? (r.score >= spec.pass ? 'okc' : '') : 'mute'}">${r ? r.score + '/' + total + (r.score >= spec.pass ? ' · Đỗ' : '') : 'Chưa làm'}</span></button>`; }).join('')}</div>
+    ${best ? `<p class="pill ok">Điểm cao nhất mọi đề: ${best.score}/${total}${best.score >= spec.pass ? ' · Đỗ' : ''}</p>` : ''}
     <div class="field"><label class="row" style="gap:8px"><input type="checkbox" class="switch" id="exReal" checked> Thi thật: bấm giờ, mỗi bài nghe phát 2 lần, không nghe lại</label></div>
     ${spec.py ? `<div class="field"><label class="row" style="gap:8px"><input type="checkbox" class="switch" id="exPy" checked> Hiện pinyin</label></div>` : ''}
-    <button class="btn pri big" id="exStart">Bắt đầu thi</button>
+    <button class="btn pri big" id="exStart">Bắt đầu ${pickSet ? 'Đề ' + pickSet : 'Đề trộn'}</button>
   </div>`;
+  $$('[data-set]').forEach(b => b.onclick = () => { examUI[lv] = +b.dataset.set; renderExam(lv); });
   $('#exStart').onclick = () => {
-    examState = buildExam(lv);
+    examState = buildExam(lv, pickSet);
     examState.real = $('#exReal').checked; examState.py = spec.py && (!$('#exPy') || $('#exPy').checked);
     examState.pos = 0; examState.start = Date.now(); examState.played = {};
     drawExam(); startTimer();
@@ -2582,8 +2609,9 @@ function finishExam() {
   st.doneAt = Date.now(); st.stopped = true; clearInterval(st.timer); try { speechSynthesis.cancel(); } catch { }
   const secScore = st.secs.map((sec, si) => { const its = st.items.map((it, k) => [it, k]).filter(([it]) => it.sec === si); const ok = its.filter(([it, k]) => isRight(it, st.ans[k])).length; return { name: sec.name, ok, n: its.length, pts: Math.round(ok / its.length * 100) }; });
   const score = secScore.reduce((a, s) => a + s.pts, 0), total = st.secs.length * 100, pass = score >= st.spec.pass;
-  const key = 'exam' + st.lv, best = S.done[key];
-  if (!best || score > best.score) { S.done[key] = { t: Date.now(), score, total }; touch('profile'); }
+  const save = key => { const b = S.done[key]; if (!b || score > b.score) { S.done[key] = { t: Date.now(), score, total }; return true; } return false; };
+  if ([save('exam' + st.lv), save('exam' + st.lv + '-' + (st.set || 0))].some(Boolean)) touch('profile');
+  const paper = st.set ? 'Đề ' + st.set : 'Đề trộn', next = st.set && st.set < EXAM_SETS ? st.set + 1 : 0;
   bump('n', st.items.length);
   const wrong = st.items.map((it, k) => [it, k]).filter(([it, k]) => !isRight(it, st.ans[k]));
   const words = [...new Set(wrong.flatMap(([it]) => (it.blank ? [it.blank.t[it.blank.k]] : []).concat(it.pic ? [it.pic] : [])).filter(h => WB[h] && !WB[h].custom))];
@@ -2596,14 +2624,15 @@ function finishExam() {
   const rightText = it => it.type === 'tf' ? (it.ans ? '✓' : '✗') : it.type === 'order' ? it.ans + it.end : it.type === 'write' ? it.ch : (it.opts[it.ans].pic ? 'ảnh ' + 'ABCD'[it.ans] + ' (' + (WB[it.opts[it.ans].pic] || {}).vi + ')' : it.opts[it.ans].zh);
   view().innerHTML = `<div class="card" style="max-width:760px;margin:10px auto;text-align:center">
     <div class="confetti" lang="zh">${pass ? '恭喜！' : '加油！'}</div><p class="mute">${pass ? 'Chúc mừng, bạn đã đỗ!' : 'Chưa đỗ, cố lên!'}</p>
+    <p class="small mute" style="margin:0">HSK ${st.lv} · ${paper}</p>
     <h1 style="margin:6px 0">${score}<span class="mute" style="font-size:22px">/${total}</span></h1><p>Điểm đỗ: ${st.spec.pass} · Thời gian làm: ${fmtClock(st.doneAt - st.start)}</p>
     <div class="stats" style="justify-content:center">${secScore.map(s => `<div><div class="stat">${s.pts}</div><div class="small mute">${s.name} · ${s.ok}/${s.n} câu</div></div>`).join('')}</div>
     ${words.length ? `<p style="margin-top:12px">Từ cần ôn: <span lang="zh" style="font-size:22px">${words.map(esc).join('、')}</span></p><button class="btn" id="exAdd">Đưa các từ này vào ôn tập hôm nay</button>` : ''}
-    <div class="row" style="justify-content:center;margin-top:14px"><button class="btn big" id="exAgain">Làm đề khác</button><a class="btn pri big" href="#path">Về Lộ trình</a></div></div>
+    <div class="row" style="justify-content:center;margin-top:14px"><button class="btn big" id="exAgain">${next ? 'Làm Đề ' + next : 'Chọn đề khác'}</button><a class="btn pri big" href="#path">Về Lộ trình</a></div></div>
   ${wrong.length ? `<div class="card" style="max-width:760px;margin:14px auto"><h2>Xem lại ${wrong.length} câu sai</h2><ol class="exrev">${wrong.map(([it, k]) => `<li><div class="small mute">${st.secs[it.sec].name} · Phần ${it.part + 1}</div>
     ${it.lines ? `<div lang="zh">${it.lines.map(l => `<div>${lineHTML(l)}</div>`).join('')}</div>` : it.passage ? `<div>${zhHTML(it.passage, true)}</div>` : ''}${it.text && !it.lines ? `<div>${zhHTML(it.text.replace(/^★ /, '★ '), true)}</div>` : ''}
     <div>Bạn chọn: <b lang="zh">${esc(ansText(it, st.ans[k]))}</b> · Đáp án: <b lang="zh" style="color:var(--ok)">${esc(rightText(it))}</b></div>${it.vi ? `<div class="small mute">${esc(it.vi)}</div>` : ''}</li>`).join('')}</ol></div>` : ''}`;
-  $('#exAgain').onclick = () => { examState = null; rerender(); };
+  $('#exAgain').onclick = () => { examUI[st.lv] = next; examState = null; rerender(); };
   if ($('#exAdd')) $('#exAdd').onclick = () => { words.forEach(h => { S.srs[h] = { ...(S.srs[h] || { i: 0, e: 2.5, r: 0, l: 0 }), d: today(), t: Date.now() }; touchSrs(h); }); toast('Đã thêm ' + words.length + ' từ vào ôn tập hôm nay'); renderTop(); };
   examState = null;
   renderTop(); window.scrollTo(0, 0);
